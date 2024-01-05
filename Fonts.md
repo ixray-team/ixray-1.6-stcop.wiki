@@ -3,8 +3,6 @@
 * Помещаете Ваш шрифт в: `$game_fonts$`. (по умолчанию `gamedata/fonts`)
 * Регистрируете в `fonts.ltx` следующим образом:
 ```ini
-
-```
 [new_font] ; Имя для использования в XML 
 shader = hud\font
 name = Arial; Имя .ttf файла без формата 
