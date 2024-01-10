@@ -6,6 +6,10 @@
 <first_middle_color color="pda_green" />
 <first_max_color color="pda_red" />
 ```
+### CUITrackBar
+* Добавлена возможность настройки UI элемента. Подробности смотреть в ```trackbar.xml```
+### CUICursor
+* Добавлена возможность настройки UI элемента. Подробности смотреть в ```cursor.xml```
 
 ## Информация о предмете 
 ### CUIKnifeParams
