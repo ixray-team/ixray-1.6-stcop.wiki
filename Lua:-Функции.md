@@ -33,4 +33,6 @@ void hold_action(action_id)
 xrTime get_start_time()
 
 bool valid_vertex(vid) 
+
+float get_compass_direction()
 ```
