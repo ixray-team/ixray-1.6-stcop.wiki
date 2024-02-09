@@ -4,4 +4,4 @@
 | [LuaFileSystem](https://github.com/lunarmodules/luafilesystem) |        lfs        |                        |
 |   [luasocket](https://github.com/lunarmodules/luasocket)   |    socket.core    |      socket.script     |
 |    [LuaPanda](https://github.com/Tencent/LuaPanda)   |                   |     LuaPanda.script    |
-|     [LuaXML](https://github.com/LuaDist/luaxml)    |       luaxml      |      luaxml.script     |
+|     [LuaXML](https://github.com/LuaDist/luaxml)    |        xml       |      luaxml.script     |
