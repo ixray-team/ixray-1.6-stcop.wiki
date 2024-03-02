@@ -4,41 +4,8 @@ bool is_first_person() -- Активна ли камера "От первого 
 void set_first_person() -- Установить камеру "От первого лица"
 void set_third_person() -- Установить камеру "От третьего лица"
 
-bool is_health_restore_boost() -- Влияет ли на актора бустер восстановления здоровья
-bool is_power_restore_boost() -- Влияет ли на актора бустер восстановления стамины
-bool is_radiation_restore_boost() -- Влияет ли на актора бустер вывода радиации
-bool is_bleeding_restore_boost() -- Влияет ли на актора бустер свёртывания крови
-bool is_weight_boost() -- Влияет ли на актора бустер повышения максимального переносимого веса
-bool is_radiation_protect_boost() -- Влияет ли на актора бустер защиты от радиации
-bool is_telepatic_protect_boost() -- Влияет ли на актора бустер защиты от пси-излучения
-bool is_chemical_burn_protect_boost() -- Влияет ли на актора бустер защиты от химического ожога
-bool is_burn_immunity_boost() -- Влияет ли на актора бустер защиты от ожога
-bool is_shock_immunity_boost() -- Влияет ли на актора бустер защиты от электричества
-bool is_radiation_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от радиации
-bool is_telepatic_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от пси-излучения
-bool is_chemical_burn_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от химического ожога
-bool is_expl_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от взрыва
-bool is_strike_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от удара
-bool is_fire_wound_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от огнестрельного ранения
-bool is_wound_immunity_boost() -- Влияет ли на прочность костюма/шлема/актора бустер уменьшения прочности от ранения
-
-float get_health_restore_boost_time() -- Время действия бустера на восстановление здоровья
-float get_power_restore_boost_time() -- Время действия бустера на восстановление стамины
-float get_radiation_restore_boost_time() -- Время действия бустера на вывод радиации
-float get_bleeding_restore_boost_time() -- Время действия бустера на свёртывание крови
-float get_weight_boost_time() -- Время действия бустера на повышение максимального переносимого веса
-float get_radiation_protect_boost_time() -- Время действия бустера на защиту от радиации
-float get_telepatic_protect_boost_time() -- Время действия бустера на защиту от пси-излучения
-float get_chemical_burn_protect_boost_time() -- Время действия бустера на защиту от химического ожога
-float get_burn_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от ожога
-float get_shock_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от электричества
-float get_radiation_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от радиации
-float get_telepatic_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от пси-излучения
-float get_chemical_burn_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от химического ожога
-float get_expl_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от взрыва
-float get_strike_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от удара
-float get_fire_wound_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от огнестрельного ранения
-float get_wound_immunity_boost_time() -- Время действия бустера на прочность костюма/шлема/актора от ранения
+bool is_booster_influence(EBoostParams) -- Влияет ли на акторабустер (параметр буста из EBoostParams)
+float get_health_restore_boost_time(EBoostParams) -- Получить время влияния бустера на актора (параметр буста из EBoostParams)
 
 void apply_booster(string) -- Применить бустер (имя секции с параметрами бустера)
 void set_booster_time(number, EBoostParams) -- Установить время влияния бустера (время, параметр буста из EBoostParams)
