@@ -9,8 +9,9 @@ float get_booster_influence_time(EBoostParams) -- Получить время в
 
 void apply_booster(string) -- Применить бустер (имя секции с параметрами бустера)
 void set_booster_time(number, EBoostParams) -- Установить время влияния бустера (время, параметр буста из EBoostParams)
+```
 
--- EBoostParams
+### EBoostParams
 -- {
 	-- eBoostHpRestore - Восстановление здоровья
 	-- eBoostPowerRestore - Восстановление стамины
