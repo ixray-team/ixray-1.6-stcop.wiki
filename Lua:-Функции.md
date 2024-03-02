@@ -4,7 +4,7 @@ bool is_first_person() -- Активна ли камера "От первого 
 void set_first_person() -- Установить камеру "От первого лица"
 void set_third_person() -- Установить камеру "От третьего лица"
 
-bool is_booster_influence(EBoostParams) -- Влияет ли на акторабустер (параметр буста из EBoostParams)
+bool is_booster_influence(EBoostParams) -- Влияет ли бустер на актора (параметр буста из EBoostParams)
 float get_booster_influence_time(EBoostParams) -- Получить время влияния бустера на актора (параметр буста из EBoostParams)
 
 void apply_booster(string) -- Применить бустер (имя секции с параметрами бустера)
