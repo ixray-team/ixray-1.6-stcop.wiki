@@ -31,7 +31,6 @@ void set_booster_time(number, EBoostParams) -- Установить время �
 	-- eBoostFireWoundImmunity - Уменьшение влияния огнестрельного ранения на прочность костюма/шлема/актора
 	-- eBoostWoundImmunity - Уменьшение влияния ранения на прочность костюма/шлема/актора
 -- }
-```
 
 ### CUIGameCustom
 ```lua
