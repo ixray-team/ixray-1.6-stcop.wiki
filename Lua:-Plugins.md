@@ -1,3 +1,9 @@
+# LuaJIT
+* [ffi](https://luajit.org/ext_ffi_semantics.html)
+* JIT
+* [bit](https://docs.gamesense.gs/docs/api/bit/)
+
+# Сторонние библиотеки 
 |     Плагин    | Пространство имён | Вспомогательный скрипт |
 |:-------------:|:-----------------:|:----------------------:|
 |    [marshal](https://github.com/richardhundt/lua-marshal)    |      marshal      |                        |
