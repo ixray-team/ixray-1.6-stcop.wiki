@@ -1,6 +1,6 @@
 # LuaJIT
 * [ffi](https://luajit.org/ext_ffi_semantics.html)
-* JIT
+* jit
 * [bit](https://docs.gamesense.gs/docs/api/bit/)
 
 # Сторонние библиотеки 
