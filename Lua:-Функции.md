@@ -1,4 +1,5 @@
 ### CActor
+* Новое
 ```lua
 bool is_first_person() -- Активна ли камера "От первого лица"
 void set_first_person() -- Установить камеру "От первого лица"
@@ -9,6 +10,30 @@ float get_booster_influence_time(EBoostParams) -- Получить время в
 
 void apply_booster(string) -- Применить бустер (имя секции с параметрами бустера)
 void set_booster_time(number, EBoostParams) -- Установить время влияния бустера (время, параметр буста из EBoostParams)
+```
+
+* CoC Extended
+```lua
+void iterate_feel_touch(function bool(id)) -- Перебирать объекты до нахождения нужного
+u8 get_weapon_substate()
+int get_ammo_count_for_type(type)
+u32 get_main_weapon_type()
+u32 get_weapon_type()
+void hide_detector() -- Убрать детектор
+bool IsOnBelt(obj) -- Проверить предмет на поясе
+obj item_on_belt(ItemID) -- Получить предмет по ID
+u32 play_hud_motion(Name, UseMix, state) -- Проиграть анимацию на худе
+void switch_state(state) -- Переключить state оружия
+u32 get_state() -- Получить state оружия
+u16 ammo_get_count() -- Получить количество патронов 
+void AmmoSetCount(count) -- Установить кол-во патронов
+int AmmoBoxSize() -- Получить кол-во патронов в 1 пачке 
+string weapon_get_ammo_section(ammo_type)
+void weapon_addon_attach(obj) 
+void weapon_addon_detach(obj) 
+bool install_upgrade(name)
+bool has_upgrade(name)
+void iterate_installed_upgrades()
 ```
 
 ### CUIGameCustom
