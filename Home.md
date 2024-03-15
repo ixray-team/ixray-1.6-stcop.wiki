@@ -24,3 +24,6 @@
 ## Рендер
 * [Шейдеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%A8%D0%B5%D0%B9%D0%B4%D0%B5%D1%80%D1%8B:-%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D1%8B)
 * Поддержка BC7 
+## Addons
+* [XMLOverride](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-XMLOverride)
+* [DLTX](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-DLTX)
