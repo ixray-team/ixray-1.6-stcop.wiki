@@ -11,3 +11,4 @@
 |   [luasocket](https://github.com/lunarmodules/luasocket)   |    socket.core    |      socket.script     |
 |    [LuaPanda](https://github.com/Tencent/LuaPanda)   |                   |     LuaPanda.script    |
 |     [LuaXML](https://github.com/LuaDist/luaxml)    |        xml       |      luaxml.script     |
+|     [luautf8](https://github.com/starwing/luautf8/blob/master/README.md)    |     luautf8     |           |
