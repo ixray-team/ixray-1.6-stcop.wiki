@@ -22,6 +22,7 @@
 * * [Экспортированные enum'ы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums)
 * * [Новые каллбеки](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-%D0%9A%D0%B0%D0%BB%D0%BB%D0%B1%D0%B5%D0%BA%D0%B8)
 * * [Новые функции](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8)
+* [Сохранения скриптовых данных (luamarshal)](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-LuaMarshal)
 ## Рендер
 * [Шейдеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%A8%D0%B5%D0%B9%D0%B4%D0%B5%D1%80%D1%8B:-%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D1%8B)
 * Поддержка BC7 
