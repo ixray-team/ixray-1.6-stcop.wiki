@@ -1,10 +1,13 @@
 ### CActor
 * Новое
+* * Камера
 ```lua
 bool is_first_person() -- Активна ли камера "От первого лица"
 void set_first_person() -- Установить камеру "От первого лица"
 void set_third_person() -- Установить камеру "От третьего лица"
-
+```
+* * [Бустеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums#eboostparams)
+```lua
 bool is_booster_influence(EBoostParams) -- Влияет ли бустер на актора (параметр буста из EBoostParams)
 float get_booster_influence_time(EBoostParams) -- Получить время влияния бустера на актора (параметр буста из EBoostParams)
 
