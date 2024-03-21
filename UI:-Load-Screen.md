@@ -3,6 +3,8 @@
 ## Наименования файлов в ресурсах
 * `ui/ui_mm_loading_screen.xml`
 * `ui/ui_mm_loading_screen_16.xml`
+* `ui/ui_mm_loading_screen_16.xml`
+* `ui/textures_descr/ui_mm_loading_screen.xml`
 
 ## Элементы
 ```xml
