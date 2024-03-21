@@ -17,6 +17,7 @@
 * [UI: Общее](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UI:-%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
 * * [XML Expression](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UI:-XML-Expression)
 * * [Load Screen](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UI:-Load-Screen)
+* * [Панель машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины#ui-индикаторы)
 ## Объекты
 * [Машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
 ## Скрипты (Lua)
