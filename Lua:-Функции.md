@@ -53,7 +53,16 @@ set_objects_per_update(count)
 set_process_time(time)
 get_children(sobj)
 ```
+* Object Iterator (Lost Alpha)
+```lua
+for id, se_obj in alife():objects() do
+    ...
+```
 
+
+<!--EndFragment-->
+</body>
+</html>
 ### level
 ```lua
 void spawn_item(section, position, lvid, parent_id) -- Улучшенный аналог alife():create
