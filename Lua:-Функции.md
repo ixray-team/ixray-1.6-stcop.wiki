@@ -1,12 +1,12 @@
-### CActor
-* Новое
-* * Камера
+## CActor
+### Новое
+* Камера
 ```cpp
 bool is_first_person()  //-- Активна ли камера "От первого лица"
 void set_first_person() //-- Установить камеру "От первого лица"
 void set_third_person() //-- Установить камеру "От третьего лица"
 ```
-* * [Бустеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums#eboostparams)
+* [Бустеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums#eboostparams)
 ```cpp
 bool is_booster_influence(EBoostParams)        //-- Влияет ли бустер на актора (параметр буста из EBoostParams)
 float get_booster_influence_time(EBoostParams) //-- Получить время влияния бустера на актора (параметр буста из EBoostParams)
@@ -15,8 +15,8 @@ void apply_booster(string)                     //-- Применить буст�
 void set_booster_time(number, EBoostParams)    //-- Установить время влияния бустера (время, параметр буста из EBoostParams)
 ```
 
-* CoC Extended
-* * Weapon
+### CoC Extended
+* Weapon
 ```cpp
 //-- State
 u8 get_weapon_substate()
@@ -33,7 +33,7 @@ bool install_upgrade(name)
 bool has_upgrade(name)
 void iterate_installed_upgrades()
 ```
-* * Other
+* Other
 ```cpp
 void iterate_feel_touch(function bool(id)) //-- Перебирать объекты вокруг актера до нахождения нужного
 void hide_detector()                       //-- Убрать детектор
