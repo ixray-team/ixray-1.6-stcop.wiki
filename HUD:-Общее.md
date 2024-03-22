@@ -6,7 +6,7 @@
 ```ini
 anm_idle_moving_empty = colt1911_idle_moving, colt1911_opened
 ```
-Теперь можно указать третий параметр, чтобы определить скорость выполнения этих движений:
+Теперь можно указать третий параметр, чтобы определить скорость исполнения:
 ```ini
 anm_idle_moving_empty = colt1911_idle_moving, colt1911_opened, 1.9
 ```
