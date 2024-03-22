@@ -16,7 +16,7 @@ void set_booster_time(number, EBoostParams)    //-- Установить вре�
 ```
 
 * CoC Extended
-* Weapon
+* * Weapon
 ```cpp
 //-- State
 u8 get_weapon_substate()
@@ -33,7 +33,7 @@ bool install_upgrade(name)
 bool has_upgrade(name)
 void iterate_installed_upgrades()
 ```
-* Other
+* * Other
 ```cpp
 void iterate_feel_touch(function bool(id)) //-- Перебирать объекты вокруг актера до нахождения нужного
 void hide_detector()                       //-- Убрать детектор
