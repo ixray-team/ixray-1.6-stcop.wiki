@@ -39,7 +39,7 @@ end
 
 function actor_binder:load(reader)
     -- ...
-    self:load_state() -- фейковый вызов ввиду неготвности биндера во время совершения коллбэка
+    self:load_state() -- фейковый вызов ввиду неготовности биндера во время совершения коллбэка
 end
 
 function actor_binder:save_state()
