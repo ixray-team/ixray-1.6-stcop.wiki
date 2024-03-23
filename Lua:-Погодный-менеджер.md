@@ -3,7 +3,7 @@
 **Модифицированный менеджер погоды предоставляет новую систему работы погодных циклов и секций**. Таким образом, при редактировании параметра `weathers` в `game_maps_single.ltx` вместо цикла или секции можно указать ключевое слово `outdoor`.
 * При спецификации `outdoor` режима для уровня, погода становится мультисекционной и работает по следующей структуре:
 ```ini
-;dynamic_weather_graphs
+; dynamic_weather_graphs
 
 [level_good] ; секция циклов "благоприятной погоды";           
 [level_bad] ; секция циклов "неблагоприятной погоды";
@@ -20,9 +20,9 @@ period_bad_length_max	= y2
 [level_surge_settings]
 surge_state = 1 ; 0
 ```
-* Пример работы наземных локаций оригинальной трилогии в `outdoor` режиме:
+; Пример работы наземных локаций оригинальной трилогии в `outdoor` режиме:
 ```ini
-# game_maps_single.ltx
+; game_maps_single.ltx
 
 [zaton]
         global_rect                      = 307.0, 90.0, 717.0, 500.000000
@@ -40,9 +40,9 @@ surge_state = 1 ; 0
         weathers                         = outdoor
 ```
 ```ini
-# environment/dynamic_weather_graphs.ltx
+; environment/dynamic_weather_graphs.ltx
 
-;ZATON
+; ZATON
 [zaton_good]
 clear = 1
 
@@ -67,7 +67,7 @@ period_bad_length_max	= 6
 [zaton_surge_settings]
 surge_state = 1
 
-;JUPITER
+; JUPITER
 [jupiter_good]
 clear = 1
 
@@ -92,7 +92,7 @@ period_bad_length_max	= 4
 [jupiter_surge_settings]
 surge_state = 1
 
-;PRIPYAT
+; PRIPYAT
 [pripyat_good]
 clear = 1
 
