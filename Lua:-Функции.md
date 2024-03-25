@@ -14,18 +14,6 @@ float get_booster_influence_time(EBoostParams) //-- Получить время 
 void apply_booster(string)                     //-- Применить бустер (имя секции с параметрами бустера)
 void set_booster_time(number, EBoostParams)    //-- Установить время влияния бустера (время, параметр буста из EBoostParams)
 ```
-### Lost Alpha
-* Level
-```cpp
-LPCSTR get_past_wdesc()
-LPCSTR get_next_wdesc()
-float get_past_wdesc_execution_time()
-float get_next_wdesc_execution_time()
-float get_weather_game_time()
-void set_past_wdesc(LPCSTR WeatherSection)
-void set_next_wdesc(LPCSTR WeatherSection)
-```
-
 ### CoC Extended
 * Weapon
 ```cpp
