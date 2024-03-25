@@ -87,8 +87,9 @@ bool valid_vertex(vid)
 float get_compass_direction()
 ```
 
-##CLevel
+## CLevel
 ### Lost Alpha
+```cpp
 LPCSTR get_past_wdesc() //-- получить предыдущую погоду
 LPCSTR get_next_wdesc() //-- получить следующую погоду
 float get_past_wdesc_execution_time() //-- получить время исполнения прошлой погоды
@@ -96,3 +97,4 @@ float get_next_wdesc_execution_time() //-- получить время след�
 float get_weather_game_time() //-- получить погодное время
 void set_past_wdesc(LPCSTR WeatherSection) //-- установить предыдущую погоду
 void set_next_wdesc(LPCSTR WeatherSection) //-- установить следующую погоду
+```
