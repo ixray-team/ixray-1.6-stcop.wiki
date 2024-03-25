@@ -46,6 +46,19 @@ void AmmoSetCount(count)                   //-- Установить кол-во
 int AmmoBoxSize()                          //-- Получить кол-во патронов в 1 пачке 
 ```
 
+
+## CLevel
+### Lost Alpha
+```cpp
+LPCSTR get_past_wdesc() //-- получить предыдущую погоду
+LPCSTR get_next_wdesc() //-- получить следующую погоду
+float get_past_wdesc_execution_time() //-- получить время исполнения прошлой погоды
+float get_next_wdesc_execution_time() //-- получить время следующей погоды
+float get_weather_game_time() //-- получить погодное время
+void set_past_wdesc(LPCSTR WeatherSection) //-- установить предыдущую погоду
+void set_next_wdesc(LPCSTR WeatherSection) //-- установить следующую погоду
+```
+
 ## CUIGameCustom
 ```lua
 AddHudMessage(string) -- Вывести сообщение на экран 
@@ -85,16 +98,4 @@ xrTime get_start_time()
 bool valid_vertex(vid) 
 
 float get_compass_direction()
-```
-
-## CLevel
-### Lost Alpha
-```cpp
-LPCSTR get_past_wdesc() //-- получить предыдущую погоду
-LPCSTR get_next_wdesc() //-- получить следующую погоду
-float get_past_wdesc_execution_time() //-- получить время исполнения прошлой погоды
-float get_next_wdesc_execution_time() //-- получить время следующей погоды
-float get_weather_game_time() //-- получить погодное время
-void set_past_wdesc(LPCSTR WeatherSection) //-- установить предыдущую погоду
-void set_next_wdesc(LPCSTR WeatherSection) //-- установить следующую погоду
 ```
