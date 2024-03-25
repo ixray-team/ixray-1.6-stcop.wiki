@@ -35,28 +35,28 @@ void iterate_installed_upgrades()
 * Other
 ```cpp
 void iterate_feel_touch(function bool(id)); //-- Перебирать объекты вокруг актера до нахождения нужного
-void hide_detector()                       //-- Убрать детектор
-bool IsOnBelt(obj)                         //-- Проверить предмет на поясе
-obj item_on_belt(ItemID)                   //-- Получить предмет по ID
-u32 play_hud_motion(Name, UseMix, state)   //-- Проиграть анимацию на худе
-void switch_state(state)                   //-- Переключить state оружия
-u32 get_state()                            //-- Получить state худового предмета
-u16 ammo_get_count()                       //-- Получить количество патронов 
-void AmmoSetCount(count)                   //-- Установить кол-во патронов
-int AmmoBoxSize()                          //-- Получить кол-во патронов в 1 пачке 
+void hide_detector();                       //-- Убрать детектор
+bool IsOnBelt(obj);                         //-- Проверить предмет на поясе
+obj item_on_belt(ItemID);                   //-- Получить предмет по ID
+u32 play_hud_motion(Name, UseMix, state);   //-- Проиграть анимацию на худе
+void switch_state(state);                   //-- Переключить state оружия
+u32 get_state();                            //-- Получить state худового предмета
+u16 ammo_get_count();                       //-- Получить количество патронов 
+void AmmoSetCount(count);                   //-- Установить кол-во патронов
+int AmmoBoxSize();                          //-- Получить кол-во патронов в 1 пачке 
 ```
 
 
 ## CLevel
 ### Lost Alpha
 ```cpp
-LPCSTR get_past_wdesc() //-- получить предыдущую погоду
-LPCSTR get_next_wdesc() //-- получить следующую погоду
-float get_past_wdesc_execution_time() //-- получить время исполнения прошлой погоды
-float get_next_wdesc_execution_time() //-- получить время следующей погоды
-float get_weather_game_time() //-- получить погодное время
-void set_past_wdesc(LPCSTR WeatherSection) //-- установить предыдущую погоду
-void set_next_wdesc(LPCSTR WeatherSection) //-- установить следующую погоду
+LPCSTR get_past_wdesc();                    //-- получить предыдущую погоду
+LPCSTR get_next_wdesc();                    //-- получить следующую погоду
+float get_past_wdesc_execution_time();      //-- получить время исполнения прошлой погоды
+float get_next_wdesc_execution_time();      //-- получить время следующей погоды
+float get_weather_game_time();              //-- получить погодное время
+void set_past_wdesc(LPCSTR WeatherSection); //-- установить предыдущую погоду
+void set_next_wdesc(LPCSTR WeatherSection); //-- установить следующую погоду
 ```
 
 ## CUIGameCustom
