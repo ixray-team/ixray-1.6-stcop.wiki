@@ -47,12 +47,12 @@ void AmmoSetCount(count)                   //-- Установить кол-во
 int AmmoBoxSize()                          //-- Получить кол-во патронов в 1 пачке 
 ```
 
-### CUIGameCustom
+## CUIGameCustom
 ```lua
 AddHudMessage(string) -- Вывести сообщение на экран 
 ```
 
-### alife_simulator
+## alife_simulator
 ```lua
 teleport_object(id, game_vertex_id, level_vertex_id, position) -- Переместить alife объект 
 iterate_info(id, function)
@@ -71,7 +71,7 @@ for id, se_obj in alife():objects() do
 <!--EndFragment-->
 </body>
 </html>
-### level
+## level
 ```lua
 void spawn_item(section, position, lvid, parent_id) -- Улучшенный аналог alife():create
 CScriptGameObject* get_target_obj() -- Объект, на который смотрит камера
