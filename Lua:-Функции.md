@@ -34,7 +34,7 @@ void iterate_installed_upgrades()
 ```
 * Other
 ```cpp
-void iterate_feel_touch(function bool(id)) //-- Перебирать объекты вокруг актера до нахождения нужного
+void iterate_feel_touch(function bool(id)); //-- Перебирать объекты вокруг актера до нахождения нужного
 void hide_detector()                       //-- Убрать детектор
 bool IsOnBelt(obj)                         //-- Проверить предмет на поясе
 obj item_on_belt(ItemID)                   //-- Получить предмет по ID
