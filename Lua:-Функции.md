@@ -45,7 +45,12 @@ u16 ammo_get_count();                       //-- Получить количес
 void AmmoSetCount(count);                   //-- Установить кол-во патронов
 int AmmoBoxSize();                          //-- Получить кол-во патронов в 1 пачке 
 ```
-
+## CCar
+```cpp
+void AddFuel(float);   //-- Добавить топливо (с учётом предела m_fuel_tank)
+property fuel;         //-- Свойство объекта: текущее топливо
+property m_fuel_tank;  //-- Свойство объекта: размер топливного бака
+```
 
 ## CLevel
 ### Lost Alpha
