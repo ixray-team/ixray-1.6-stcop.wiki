@@ -49,7 +49,7 @@ int AmmoBoxSize();                          //-- Получить кол-во п
 ```cpp
 void AddFuel(float);   //-- Добавить топливо (с учётом предела m_fuel_tank)
 property fuel;         //-- Свойство объекта: текущее топливо
-property m_fuel_tank;  //-- Свойство объекта: размер топливного бака
+property fuel_tank;  //-- Свойство объекта: размер топливного бака
 ```
 
 ## CLevel
