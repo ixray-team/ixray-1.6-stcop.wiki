@@ -10,7 +10,6 @@ weapon_jammed(owner, weapon)
 weapon_fired(owner, weapon, ammo_elapsed, ammo_type)
 weapon_zoom_in(owner, weapon)
 weapon_zoom_out(owner, weapon)
-weapon_magazine_empty
 ```
 
 ### CActor
