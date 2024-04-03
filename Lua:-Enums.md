@@ -18,3 +18,34 @@ eBoostStrikeImmunity -- Уменьшение влияния удара на пр
 eBoostFireWoundImmunity -- Уменьшение влияния огнестрельного ранения на прочность костюма/шлема/актора
 eBoostWoundImmunity -- Уменьшение влияния ранения на прочность костюма/шлема/актора
 ```
+
+### EMovementStates
+```lua
+eOld -- Предыдущее состояние движения актора
+eWishful -- Желаемое состояние движения актора
+eReal -- Реальное состояние движения актора
+```
+
+### EMoveCommand
+```lua
+mcFwd -- Актор идёт вперед
+mcBack -- Актор идёт назад
+mcLStrafe -- Актор идёт влево
+mcRStrafe -- Актор идёт вправо
+mcCrouch -- Актор присел
+mcAccel -- Актор идёт медленным шагом
+mcTurn -- Актор поворачивается
+mcJump -- Актор прыгнул
+mcFall -- Актор падает
+mcLanding -- Актор приземляется
+mcLanding2 -- Актор приземляется с потерей здоровья
+mcClimb -- Актора забирается по лестнице
+mcSprint -- Актор бежит
+mcLLookout -- Актор выглядывает влево
+mcRLookout -- Актор выглядывает вправо
+mcAnyMove -- Актор в одном/нескольких из этих состояний: mcFwd, mcBack, mcLStrafe, mcRStrafe
+mcAnyAction -- Актор в одном/нескольких из этих состояний: mcAnyMove, mcJump, mcFall, mcLanding, mcLanding2
+mcAnyState -- Актор в одном/нескольких из этих состояний: mcCrouch, mcAccel, mcClimb, mcSprint
+mcLookout -- Актор в одном/нескольких из этих состояний: mcLLookout, mcRLookout 
+mcJumpSeq -- Актор в одном/нескольких из этих состояний: mcJump, mcFall, mcLanding, mcLanding2
+```
