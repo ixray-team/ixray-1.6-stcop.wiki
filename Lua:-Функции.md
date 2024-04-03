@@ -6,35 +6,35 @@ bool is_god_mode() //-- Находится ли ГГ в "режиме бога"
 ```
 * Камера
 ```cpp
-bool is_first_person()  //-- Активна ли камера "От первого лица"
-void set_first_person() //-- Установить камеру "От первого лица"
-void set_third_person() //-- Установить камеру "От третьего лица"
+bool is_first_person();  //-- Активна ли камера "От первого лица"
+void set_first_person(); //-- Установить камеру "От первого лица"
+void set_third_person(); //-- Установить камеру "От третьего лица"
 ```
 * [Бустеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums#eboostparams)
 ```cpp
-bool is_booster_influence(EBoostParams)        //-- Влияет ли бустер на актора (параметр буста из EBoostParams)
-float get_booster_influence_time(EBoostParams) //-- Получить время влияния бустера на актора (параметр буста из EBoostParams)
+bool is_booster_influence(EBoostParams);        //-- Влияет ли бустер на актора (параметр буста из EBoostParams)
+float get_booster_influence_time(EBoostParams); //-- Получить время влияния бустера на актора (параметр буста из EBoostParams)
 
-void apply_booster(string)                     //-- Применить бустер (имя секции с параметрами бустера)
-void set_booster_time(number, EBoostParams)    //-- Установить время влияния бустера (время, параметр буста из EBoostParams)
+void apply_booster(string);                     //-- Применить бустер (имя секции с параметрами бустера)
+void set_booster_time(number, EBoostParams);    //-- Установить время влияния бустера (время, параметр буста из EBoostParams)
 ```
 ### CoC Extended
 * Weapon
 ```cpp
 //-- State
-u8 get_weapon_substate()
-int get_ammo_count_for_type(type)
-u32 get_main_weapon_type()
-u32 get_weapon_type()
+u8 get_weapon_substate();
+int get_ammo_count_for_type(type);
+u32 get_main_weapon_type();
+u32 get_weapon_type();
 
-string weapon_get_ammo_section(ammo_type)
-void weapon_addon_attach(obj) 
-void weapon_addon_detach(obj) 
+string weapon_get_ammo_section(ammo_type);
+void weapon_addon_attach(obj);
+void weapon_addon_detach(obj);
 
 //-- Upgrades
-bool install_upgrade(name)
-bool has_upgrade(name)
-void iterate_installed_upgrades()
+bool install_upgrade(name);
+bool has_upgrade(name);
+void iterate_installed_upgrades();
 ```
 * Other
 ```cpp
