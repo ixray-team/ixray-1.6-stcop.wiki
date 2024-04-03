@@ -18,7 +18,7 @@ float get_booster_influence_time(EBoostParams); //-- Получить время
 void apply_booster(string);                     //-- Применить бустер (имя секции с параметрами бустера)
 void set_booster_time(number, EBoostParams);    //-- Установить время влияния бустера (время, параметр буста из EBoostParams)
 ```
-* [Движение]
+* Движение
 ```cpp
 bool get_movement_state(EMovementStates, EMoveCommand); //-- Получить состояние движения актора (стейт, команда)
 void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние актора (стейт, команда, статус)
