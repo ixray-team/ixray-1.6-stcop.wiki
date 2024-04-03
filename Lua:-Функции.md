@@ -20,7 +20,7 @@ void set_booster_time(number, EBoostParams);    //-- Установить вре
 ```
 * [Движение]
 ```cpp
-bool get_movement_state(EMovementStates(https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums#emovementstates), EMoveCommand(https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-Enums#emovecommand)); //-- Получить состояние движения актора (стейт, команда)
+bool get_movement_state(EMovementStates, EMoveCommand); //-- Получить состояние движения актора (стейт, команда)
 void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние актора (стейт, команда, статус)
 ```
 ### CoC Extended
