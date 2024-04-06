@@ -67,7 +67,15 @@
 * fltPlayerBleedingSpeed
 
 ## Пример
+Мы хотим вывести текст текущим здоровьем актера 
+![image](https://github.com/ixray-team/ixray-1.6-stcop/assets/13867290/9d47613b-871b-4429-aac0-687156f53da5)
+
 ```xml
-<state_progress x="19" y="1" width="98" height="18" horz="1" min="0" max="1" pos="0"
-	expression="floor(fltActorOutfitRadiationProtection + fltActorHelmetRadiationProtection + fltActorBoostRadiationProtection + fltArtefactsRadiationProtection / fltZoneMaxPowerRadiationProtection * 31.0) / 31.0">
+<a_health_text x="143" y="680" width="20" height="66" stretch="1"
+			expression="floor(fltPlayerHealth * 100.0)">
+			<text x="0" y="20" align="r" vert_align="t" font="graffiti32"/>
+		</a_health_text>
 ```
+
+* `fltPlayerHealth` хранит значение от 0 до 1, поэтому умножим на 100
+* Полученное значение имеет дробную часть, поэтому приведём результат к большему целому числу, вызвав `floor`
