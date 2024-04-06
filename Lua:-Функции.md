@@ -92,24 +92,3 @@ get_children(sobj)
 for id, se_obj in alife():objects() do
     ...
 ```
-
-
-<!--EndFragment-->
-</body>
-</html>
-## level
-```lua
-void spawn_item(section, position, lvid, parent_id) -- Улучшенный аналог alife():create
-CScriptGameObject* get_target_obj() -- Объект, на который смотрит камера
-float get_target_dist() -- Дистанция до объекта перед камерой 
-
-void press_action(action_id)
-void release_action(action_id)
-void hold_action(action_id)
-
-xrTime get_start_time()
-
-bool valid_vertex(vid) 
-
-float get_compass_direction()
-```
