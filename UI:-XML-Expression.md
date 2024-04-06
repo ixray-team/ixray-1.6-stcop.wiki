@@ -68,6 +68,7 @@
 
 ## Пример
 Мы хотим вывести текст текущим здоровьем актера 
+
 ![image](https://github.com/ixray-team/ixray-1.6-stcop/assets/13867290/9d47613b-871b-4429-aac0-687156f53da5)
 
 ```xml
