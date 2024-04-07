@@ -15,7 +15,7 @@
 ### Математика 
 * [floor](https://en.cppreference.com/w/cpp/numeric/math/floor)
 * [ceil](https://en.cppreference.com/w/cpp/numeric/math/ceil)
-### Игровые данные
+## Константы
 > flt - float; int - int; str - xr_string
 * fltActorOutfitBurnProtection
 * fltActorOutfitShockProtection
