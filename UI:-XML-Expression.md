@@ -8,64 +8,69 @@
 * `int`
 * `u32` (unsigned int)
 * `u16`(unsigned short)
-* `xr_string` (std::string)
+* `string` (shared_str)
 * `bool`
 
 ## Функции
 ### Математика 
 * [floor](https://en.cppreference.com/w/cpp/numeric/math/floor)
 * [ceil](https://en.cppreference.com/w/cpp/numeric/math/ceil)
+
 ## Константы
-> flt - float; int - int; str - xr_string
-* fltActorOutfitBurnProtection
-* fltActorOutfitShockProtection
-* fltActorOutfitChemicalBurnProtection	
-* fltActorOutfitRadiationProtection	
-* fltActorOutfitTelepaticProtection	
-* fltActorOutfitWoundProtection		
-* fltActorOutfitFireWoundProtection	
-* fltActorOutfitStrikeProtection		
-* fltActorOutfitExplosionProtection	
-* fltActorOutfitMaxFireWoundProtection
-* fltActorHelmetBurnProtection			
-* fltActorHelmetShockProtection		
-* fltActorHelmetChemicalBurnProtection	
-* fltActorHelmetRadiationProtection	
-* fltActorHelmetTelepaticProtection	
-* fltActorHelmetWoundProtection		
-* fltActorHelmetFireWoundProtection	
-* fltActorHelmetStrikeProtection		
-* fltActorHelmetExplosionProtection
-* fltActorBoostRadiationProtection		
-* fltActorBoostTelepaticProtection		
-* fltActorBoostChemicalBurnProtection
-* fltArtefactsBurnProtection			
-* fltArtefactsShockProtection			
-* fltArtefactsChemicalBurnProtection	
-* fltArtefactsRadiationProtection		
-* fltArtefactsTelepaticProtection		
-* fltArtefactsWoundProtection			
-* fltArtefactsFireWoundProtection		
-* fltArtefactsStrikeProtection			
-* fltArtefactsExplosionProtection
-* fltZoneMaxPowerBurnProtection		
-* fltZoneMaxPowerShockProtection		
-* fltZoneMaxPowerChemicalBurnProtection
-* fltZoneMaxPowerRadiationProtection	
-* fltZoneMaxPowerTelepaticProtection	
-* fltZoneMaxPowerWoundProtection		
-* fltZoneMaxPowerFireWoundProtection	
-* fltZoneMaxPowerStrikeProtection	
-* fltZoneMaxPowerExplosionProtection
-* intPDAActiveContacts
-* strPlayerName
-* fltPlayerHealth
-* fltPlayerRad
-* fltPlayerPsy
-* fltPlayerPower
-* fltPlayerSatiety
-* fltPlayerRestoreSpeed
-* fltPlayerBleedingSpeed
+> flt - float; int - int; str - string
+```lua
+fltActorOutfitBurnProtection
+fltActorOutfitShockProtection
+fltActorOutfitChemicalBurnProtection	
+fltActorOutfitRadiationProtection	
+fltActorOutfitTelepaticProtection	
+fltActorOutfitWoundProtection		
+fltActorOutfitFireWoundProtection	
+fltActorOutfitStrikeProtection		
+fltActorOutfitExplosionProtection	
+fltActorOutfitMaxFireWoundProtection
+fltActorHelmetBurnProtection			
+fltActorHelmetShockProtection		
+fltActorHelmetChemicalBurnProtection	
+fltActorHelmetRadiationProtection	
+fltActorHelmetTelepaticProtection	
+fltActorHelmetWoundProtection		
+fltActorHelmetFireWoundProtection	
+fltActorHelmetStrikeProtection		
+fltActorHelmetExplosionProtection
+fltActorBoostRadiationProtection		
+fltActorBoostTelepaticProtection		
+fltActorBoostChemicalBurnProtection
+fltArtefactsBurnProtection			
+fltArtefactsShockProtection			
+fltArtefactsChemicalBurnProtection	
+fltArtefactsRadiationProtection		
+fltArtefactsTelepaticProtection		
+fltArtefactsWoundProtection			
+fltArtefactsFireWoundProtection		
+fltArtefactsStrikeProtection			
+fltArtefactsExplosionProtection
+fltZoneMaxPowerBurnProtection		
+fltZoneMaxPowerShockProtection		
+fltZoneMaxPowerChemicalBurnProtection
+fltZoneMaxPowerRadiationProtection	
+fltZoneMaxPowerTelepaticProtection	
+fltZoneMaxPowerWoundProtection		
+fltZoneMaxPowerFireWoundProtection	
+fltZoneMaxPowerStrikeProtection	
+fltZoneMaxPowerExplosionProtection
+fltPlayerHealth
+fltPlayerRad
+fltPlayerPsy
+fltPlayerPower
+fltPlayerSatiety
+fltPlayerRestoreSpeed
+fltPlayerBleedingSpeed
+
+intPDAActiveContacts
+
+strPlayerName
+```
 
 ## Пример
 Вывод текста о текущем здоровье актера 
