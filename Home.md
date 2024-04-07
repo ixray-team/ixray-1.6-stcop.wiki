@@ -38,3 +38,6 @@
 ## Addons
 * [XMLOverride](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-XMLOverride)
 * [DLTX](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-DLTX)
+## Утилиты
+* [Компиляторы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компиляторы)
+* [Компрессор](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компрессор)
