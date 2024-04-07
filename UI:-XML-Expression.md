@@ -9,7 +9,7 @@
 * `u32` (unsigned int)
 * `u16`(unsigned short)
 * `xr_string` (std::string)
-* `bool` (std::string)
+* `bool`
 
 ## Функции
 ### Математика 
