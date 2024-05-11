@@ -18,7 +18,7 @@
         <texture>ui_wp_prop_damage</texture>
     </static_damage>
     
-    <!-- Иконка эргономики-->
+    <!-- Иконка удобности-->
     <static_handling x="0" y="28" width="14" height="18" stretch="1">
         <texture>ui_wp_prop_ergonomics</texture>
     </static_handling>
@@ -33,7 +33,7 @@
         <text font="letterica16" color="ui_2" align="l">ui_inv_damage</text>
     </cap_damage>
     
-    <!-- Надпись "Эргономика" -->
+    <!-- Надпись "Удобность" -->
     <cap_handling x="18" y="30" width="80" height="8">
         <text font="letterica16" color="ui_2" align="l">ui_inv_handling</text>
     </cap_handling>
@@ -55,7 +55,7 @@
         <color_more color="pda_green"/>
     </progress_damage>
     
-    <!-- Прогресс-бар обращения -->
+    <!-- Прогресс-бар удобности -->
     <progress_handling x="104" y="32" width="101" height="9" horz="1">
         <progress>
             <texture a="150">ui_inGame2_hint_wnd_bar_alfa_line_16</texture>
