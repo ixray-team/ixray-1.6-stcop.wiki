@@ -19,6 +19,7 @@
 * * [XML Expression](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UI:-XML-Expression)
 * * [Load Screen](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UI:-Load-Screen)
 * * [Панель машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины#ui-индикаторы)
+* * [UIKnifeParams](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UIKnifeParams)
 ## Объекты
 * [Машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
 * [NPC](https://github.com/ixray-team/ixray-1.6-stcop/wiki/NPC)
