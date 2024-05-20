@@ -21,10 +21,11 @@
 * * [Load Screen](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UI:-Load-Screen)
 * * [Панель машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины#ui-индикаторы)
 * * [UIKnifeParams](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UIKnifeParams)
-## Объекты
+## Разное
 * [Машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
 * [NPC](https://github.com/ixray-team/ixray-1.6-stcop/wiki/NPC)
 * [HUD Объекты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
+* [HUD Анимации](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-Анимации)
 * [Зоны (Костры, аномалии...)](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Zones)
 ## Скрипты (Lua)
 * [Базовое пространство имён](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua:-%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%BE-%D0%B8%D0%BC%D1%91%D0%BD)
