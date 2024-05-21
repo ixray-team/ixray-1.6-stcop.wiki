@@ -67,7 +67,10 @@ item_position          = 0.000075,-0.004612,0.001283 ; Позиция предм
 item_orientation       = 0.045015,1.047468,0.056850  ; Поворот предмета 
 
 item_visual            = dynamics\weapons\wpn_eat\injectors\wpn_injector_big_antirad_hud.ogf ; Модель худ-анимации
-anm_use                = antirad_hands_eat_invtrans, antirad_wpn_eat                         ; Проигрывая анимация
+anm_use                = antirad_hands_eat_invtrans, antirad_wpn_eat                         ; Проигрываемая анимация (для предметов, не являющихся едой - можно указывать своё название)
 attach_place_idx       = 0
 ```
 > * Так же есть поддержка анимации использования предметов. Для этого достаточно содержимое секции выше перенести в секцию предмета 
+
+## Проигрывание анимации 
+Если Вам нужно проиграть анимацию (кроме момента, с использование предмета), то можно вызвать луа функцию `animslot::play("my_hud_anim", "anm_use")` 
