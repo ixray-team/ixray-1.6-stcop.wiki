@@ -103,3 +103,21 @@ for id, se_obj in alife():objects() do
 ```lua
 animslot::play(section, anim) //-- Проиграть анимацию на худе 
 ```
+
+## [CEatableItem](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Используемые-предметы)
+* Функции
+```cpp
+bool Empty();              //-- Предмет больше не может быть использован
+bool CanDelete();          //-- Предмет будет удалён, если его нельзя будет использовать
+bool GetMaxUses();         //-- Кол-во максимальных использований 
+u8 GetRemainingUses();     //-- Кол-во оставшихся использований
+void SetRemainingUses(u8); //-- Установить кол-во оставшихся использований
+float Weight();            //-- Текущий вес предмета
+int Cost();                //-- Стоимость предмета
+```
+* Свойства 
+```cpp
+bool m_bRemoveAfterUse; //-- Предмет будет удалён, если его нельзя будет использовать
+float m_fWeightFull     //-- Начальный вес предмета 
+float m_fWeightEmpty    //-- Вес пустого предмета 
+```
