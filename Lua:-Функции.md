@@ -1,11 +1,11 @@
-## Глобальное пространство 
+# Глобальное пространство 
 ```cpp
 bool IsDedicated(); //-- Скрипт был вызван на Dedicated сервере
 bool OnClient();    //-- Скрипт был вызван на стороне клиента 
 bool OnServer();    //-- Скрипт был вызван на стороне сервера
 ```
-## CActor
-### Новое
+# CActor
+## Новое
 * Статус ГГ
 ```cpp
 bool is_god_mode() //-- Находится ли ГГ в "режиме бога"
@@ -34,7 +34,7 @@ void set_actor_shadow(bool); //-- Включить/выключить тень �
 bool get_movement_state(EMovementStates, EMoveCommand); //-- Получить состояние движения актора (стейт, команда)
 void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние актора (стейт, команда, статус)
 ```
-### CoC Extended
+# CoC Extended
 * Weapon
 ```cpp
 //-- State
@@ -65,15 +65,15 @@ u16 ammo_get_count();                       //-- Получить количес
 void AmmoSetCount(count);                   //-- Установить кол-во патронов
 int AmmoBoxSize();                          //-- Получить кол-во патронов в 1 пачке 
 ```
-## CCar
+# CCar
 ```cpp
 void AddFuel(float);   //-- Добавить топливо (с учётом предела m_fuel_tank)
 property fuel;         //-- Свойство объекта: текущее топливо
 property fuel_tank;  //-- Свойство объекта: размер топливного бака
 ```
 
-## CLevel
-### Lost Alpha
+# CLevel
+## From Lost Alpha
 ```cpp
 LPCSTR get_past_wdesc();                    //-- получить предыдущую погоду
 LPCSTR get_next_wdesc();                    //-- получить следующую погоду
@@ -84,12 +84,12 @@ void set_past_wdesc(LPCSTR WeatherSection); //-- установить преды
 void set_next_wdesc(LPCSTR WeatherSection); //-- установить следующую погоду
 ```
 
-## CUIGameCustom
+# CUIGameCustom
 ```lua
 AddHudMessage(string) -- Вывести сообщение на экран 
 ```
 
-## alife_simulator
+# alife_simulator
 ```lua
 teleport_object(id, game_vertex_id, level_vertex_id, position) -- Переместить alife объект 
 iterate_info(id, function)
@@ -104,12 +104,23 @@ for id, se_obj in alife():objects() do
     ...
 ```
 
-## [animslot](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-%D0%90%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8)
+# ```game```
+* `CTime`
+```lua
+save(packet) --// Сохраняет время в сжатом виде (4 байта) 
+load(packet) --// Загружает время в сжатом виде (4 байта) 
+```
+# `save`
+```lua
+set_stage(name) --// Передать название текущего чанка в движок (отладочная информация)
+call_error()    --// Вызвать ошибку при сохранении (отладочная информация)
+```
+# [animslot](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-%D0%90%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8)
 ```lua
 animslot::play(section, anim) //-- Проиграть анимацию на худе 
 ```
 
-## [CEatableItem](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Используемые-предметы)
+# [CEatableItem](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Используемые-предметы)
 * Функции
 ```cpp
 bool Empty();              //-- Предмет больше не может быть использован
@@ -122,7 +133,7 @@ int Cost();                //-- Стоимость предмета
 ```
 * Свойства 
 ```cpp
-bool m_bRemoveAfterUse; //-- Предмет будет удалён, если его нельзя будет использовать
-float m_fWeightFull     //-- Начальный вес предмета 
-float m_fWeightEmpty    //-- Вес пустого предмета 
+bool m_bRemoveAfterUse;  //-- Предмет будет удалён, если его нельзя будет использовать
+float m_fWeightFull;     //-- Начальный вес предмета 
+float m_fWeightEmpty;    //-- Вес пустого предмета 
 ```
