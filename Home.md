@@ -43,6 +43,7 @@
 * [Анимации](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Анимации)
 * Поддержка BC7 
 ## Addons
+* [Основы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
 * [XMLOverride](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-XMLOverride)
 * [DLTX](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Addons:-DLTX)
 ## Утилиты
