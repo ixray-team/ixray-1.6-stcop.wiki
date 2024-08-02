@@ -11,7 +11,7 @@ anm_idle_moving_empty = colt1911_idle_moving, colt1911_opened
 anm_idle_moving_empty = colt1911_idle_moving, colt1911_opened, 1.9
 ```
 ### HUD objects
-* Добавлен параметр `hud_fov`, который прописывается в `hud` секцию итема. Он позволяет выставить hud_fov индивидуально для активного итема.
+* Добавлен параметр `hud_fov`, который прописывается в `hud` секцию итема. Он позволяет выставить худ фов индивидуально для активного итема.
 ```ini
 hud_fov = float
 ```
