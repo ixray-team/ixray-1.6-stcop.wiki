@@ -9,6 +9,10 @@
 ```lua
 -- _g.script
 local intercepts = {
+	save = {},
+	load = {},
+	update = {},
+
 	save_state = {},
 	load_state = {}
 }
