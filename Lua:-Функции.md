@@ -141,179 +141,189 @@ float m_fWeightEmpty;    //-- Вес пустого предмета
 ## CMapManager
 * Функции
 ```cpp
-void RemoveMapLocationByObjectID(u16 id); 
-//-- Удаляет местоположение карты по идентификатору объекта
-
 void RemoveMapLocation(CMapLocation* ml); 
-//-- Удаляет указанное местоположение карты
+//-- Удаляет указанную локацию на карте
+
+void RemoveMapLocationByObjectID(u16 id); 
+//-- Удаляет локацию на карте по идентификатору объекта
 
 void DisableAllPointers(); 
 //-- Отключает все указатели на карте
 
 void MapLocationsForEach(LPCSTR spot_type, u16 id, const luabind::functor<bool>& functor); 
-//-- Выполняет заданную функцию для каждого местоположения карты с указанным типом и идентификатором
+//-- Выполняет заданную функцию для каждой локации на карте с указанным типом и идентификатором
 
 void AllLocationsForEach(const luabind::functor<bool>& functor); 
-//-- Выполняет заданную функцию для всех местоположений на карте
+//-- Выполняет заданную функцию для всех локаций на карте
 ```
-* Пример использования на Lua
-```lua
--- Пример использования RemoveMapLocationByObjectID
-mapManager:RemoveMapLocationByObjectID(123)
 
--- Пример использования RemoveMapLocation
-local location = mapManager:GetMapLocation("spot_type", 123)
-mapManager:RemoveMapLocation(location)
+<details>
+  <summary>Примеры</summary>
+   
+  ```lua
+  -- Пример использования RemoveMapLocationByObjectID
+  mapManager:RemoveMapLocationByObjectID(123)
 
--- Пример использования DisableAllPointers
-mapManager:DisableAllPointers()
+  -- Пример использования RemoveMapLocation
+  local location = mapManager:GetMapLocation("spot_type", 123)
+  mapManager:RemoveMapLocation(location)
 
--- Пример использования MapLocationsForEach
-mapManager:MapLocationsForEach("spot_type", 123, function(location)
-    print(location:GetHint())
-    return false -- возвращает true, если нужно прервать итерацию
-end)
+  -- Пример использования DisableAllPointers
+  mapManager:DisableAllPointers()
 
--- Пример использования AllLocationsForEach
-mapManager:AllLocationsForEach(function(location)
-    print(location:GetHint())
-    return false -- возвращает true, если нужно прервать итерацию
-end)
-```
+  -- Пример использования MapLocationsForEach
+  mapManager:MapLocationsForEach("spot_type", 123, function(location)
+	  print(location:GetHint())
+	  return false -- возвращает true, если нужно прервать итерацию
+  end)
+
+  -- Пример использования AllLocationsForEach
+  mapManager:AllLocationsForEach(function(location)
+	  print(location:GetHint())
+	  return false -- возвращает true, если нужно прервать итерацию
+  end)
+  ```
+
+</details>
+
 ## CMapLocation
 * Функции
 ```cpp
 bool HintEnabled(); 
-//-- Проверяет, включены ли подсказки для местоположения карты
+//-- Проверяет, включены ли подсказки для локаций на карте
 
 LPCSTR GetHint(); 
-//-- Возвращает подсказку, связанную с местоположением карты
+//-- Возвращает подсказку, связанную с локацией на карте
 
 void SetHint(const shared_str& hint); 
-//-- Устанавливает подсказку для местоположения карты
+//-- Устанавливает подсказку для локации на карте
 
 bool PointerEnabled(); 
-//-- Проверяет, включены ли указатели для местоположения карты
+//-- Проверяет, включены ли указатели для локаций на карте
 
 void EnablePointer(); 
-//-- Включает указатель для местоположения карты
+//-- Включает указатель для локации на карте
 
 void DisablePointer(); 
-//-- Отключает указатель для местоположения карты
+//-- Отключает указатель для локации на карте
 
 LPCSTR GetType() const; 
-//-- Возвращает тип местоположения карты
+//-- Возвращает тип локации на карте
 
 Fvector2 SpotSize(); 
-//-- Возвращает размер метки местоположения на карте
+//-- Возвращает размер метки на карте
 
 bool IsUserDefined() const; 
-//-- Проверяет, является ли местоположение карты пользовательским
+//-- Проверяет, является ли локация на карты объявленной пользователем
 
 void SetUserDefinedFlag(BOOL state); 
-//-- Устанавливает флаг пользовательского местоположения карты
+//-- Устанавливает флаг объявления локации пользовательской 
 
 void HighlightSpot(bool state, const Fcolor& color); 
 //-- Подсвечивает метку на карте
 
 bool Collidable() const; 
-//-- Проверяет, является ли местоположение карты коллидирующим
+//-- Проверяет, является ли локация на каре коллидирующей
 
 bool SpotEnabled(); 
-//-- Проверяет, включена ли метка для местоположения карты
+//-- Проверяет, включена ли метка для локации на карте
 
 void EnableSpot(); 
-//-- Включает метку для местоположения карты
+//-- Включает метку для локации на карте
 
 void DisableSpot(); 
-//-- Отключает метку для местоположения карты
+//-- Отключает метку для локации на карте
 
 const shared_str& GetLevelName(); 
-//-- Возвращает название уровня, связанного с местоположением карты
+//-- Возвращает название уровня, связанного с локацией на карте
 
 const Fvector2& GetPosition(); 
-//-- Возвращает позицию местоположения карты
+//-- Возвращает позицию локации на карте
 
 u16 ObjectID(); 
-//-- Возвращает идентификатор объекта местоположения карты
+//-- Возвращает идентификатор объекта локации на карте
 
 Fvector GetLastPosition(); 
-//-- Возвращает последнюю известную позицию местоположения карты
+//-- Возвращает последнюю известную позицию локации на карте
 ```
-* Пример использования на Lua
-```lua
--- Пример использования HintEnabled
-if location:HintEnabled() then
-    print("Подсказка включена")
-end
+<details>
+  <summary>Примеры</summary>
+  
+  ```lua
+  -- Пример использования HintEnabled
+  if location:HintEnabled() then
+      print("Подсказка включена")
+  end
 
--- Пример использования GetHint
-local hint = location:GetHint()
-print("Подсказка: " .. hint)
+  -- Пример использования GetHint
+  local hint = location:GetHint()
+  print("Подсказка: " .. hint)
 
--- Пример использования SetHint
-location:SetHint("Новая подсказка")
+  -- Пример использования SetHint
+  location:SetHint("Новая подсказка")
 
--- Пример использования PointerEnabled
-if location:PointerEnabled() then
-    print("Указатель включен")
-end
+  -- Пример использования PointerEnabled
+  if location:PointerEnabled() then
+      print("Указатель включен")
+  end
 
--- Пример использования EnablePointer
-location:EnablePointer()
+  -- Пример использования EnablePointer
+  location:EnablePointer()
 
--- Пример использования DisablePointer
-location:DisablePointer()
+  -- Пример использования DisablePointer
+  location:DisablePointer()
 
--- Пример использования GetType
-local type = location:GetType()
-print("Тип местоположения: " .. type)
+  -- Пример использования GetType
+  local type = location:GetType()
+  print("Тип местоположения: " .. type)
 
--- Пример использования SpotSize
-local size = location:SpotSize()
-print("Размер метки: " .. size.x .. ", " .. size.y)
+  -- Пример использования SpotSize
+  local size = location:SpotSize()
+  print("Размер метки: " .. size.x .. ", " .. size.y)
 
--- Пример использования IsUserDefined
-if location:IsUserDefined() then
-    print("Пользовательское местоположение")
-end
+  -- Пример использования IsUserDefined
+  if location:IsUserDefined() then
+      print("Пользовательское местоположение")
+  end
 
--- Пример использования SetUserDefinedFlag
-location:SetUserDefinedFlag(true)
+  -- Пример использования SetUserDefinedFlag
+  location:SetUserDefinedFlag(true)
 
--- Пример использования HighlightSpot
-local color = {r = 1, g = 0, b = 0, a = 1}
-location:HighlightSpot(true, color)
+  -- Пример использования HighlightSpot
+  local color = {r = 1, g = 0, b = 0, a = 1}
+  location:HighlightSpot(true, color)
 
--- Пример использования Collidable
-if location:Collidable() then
-    print("Местоположение коллидирующее")
-end
+  -- Пример использования Collidable
+  if location:Collidable() then
+      print("Местоположение коллидирующее")
+  end
 
--- Пример использования SpotEnabled
-if location:SpotEnabled() then
-    print("Метка включена")
-end
+  -- Пример использования SpotEnabled
+  if location:SpotEnabled() then
+      print("Метка включена")
+  end
 
--- Пример использования EnableSpot
-location:EnableSpot()
+  -- Пример использования EnableSpot
+  location:EnableSpot()
 
--- Пример использования DisableSpot
-location:DisableSpot()
+  -- Пример использования DisableSpot
+  location:DisableSpot()
 
--- Пример использования GetLevelName
-local levelName = location:GetLevelName()
-print("Название уровня: " .. levelName)
+  -- Пример использования GetLevelName
+  local levelName = location:GetLevelName()
+  print("Название уровня: " .. levelName)
 
--- Пример использования GetPosition
-local position = location:GetPosition()
-print("Позиция: " .. position.x .. ", " .. position.y)
+  -- Пример использования GetPosition
+  local position = location:GetPosition()
+  print("Позиция: " .. position.x .. ", " .. position.y)
 
--- Пример использования ObjectID
-local id = location:ObjectID()
-print("ID объекта: " .. id)
+  -- Пример использования ObjectID
+  local id = location:ObjectID()
+  print("ID объекта: " .. id)
 
--- Пример использования GetLastPosition
-local lastPosition = location:GetLastPosition()
-print("Последняя позиция: " .. lastPosition.x .. ", " .. lastPosition.y .. ", " .. lastPosition.z)
-```
+  -- Пример использования GetLastPosition
+  local lastPosition = location:GetLastPosition()
+  print("Последняя позиция: " .. lastPosition.x .. ", " .. lastPosition.y .. ", " .. lastPosition.z)
+  ```
+
+<details>
