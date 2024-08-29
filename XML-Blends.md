@@ -39,7 +39,7 @@ end
 ```
 ## Синтаксис
 
-### <element_[id]> 
+### Tag **element_[id]**
 * `ps` - pixel shader file
 * `vs` - vertex shader file
 * `gs` - geometry shader file
@@ -48,35 +48,34 @@ end
 * `zread` - zbuffer read (0/1)
 * `zwrite` - zbuffer write (0/1)
 
-
-### <blend>
+### Tag **blend**
 * `status` - enable/disable (0/1)
 * `src` - input type (`zero`/`one`/`srccolor`/`invsrccolor`/`srcalpha`/`destalpha`/`invdestalpha`/`destcolor`/`invdestcolor`/`srcalphasat`)
 * `dest` - output type (`zero`/`one`/`srccolor`/`invsrccolor`/`srcalpha`/`destalpha`/`invdestalpha`/`destcolor`/`invdestcolor`/`srcalphasat`)
 
-### <sort>
+### Tag **sort**
 * `status` - enable/disable (0/1)
 * `count` - priority (number)
 
-### <flags>
+### Tag **flags**
 * `dist` - enable/disable distort (0/1)
 * `emissive` - enable/disable emissive (0/1)
 * `wmark` - enable/disable wmark (0/1)
 
-### <atoc>
+### Tag **atoc**
 * `status` - enable/disable (0/1)
 
-### <aref>
+### Tag **aref**
 * `status` - enable/disable (0/1)
 * `count` - count (number)
 
-### <color>
+### Tag **color**
 * `r` - enable/disable r-channel write (0/1)
 * `g` - enable/disable g-channel write (0/1)
 * `b` - enable/disable b-channel write (0/1)
 * `a` - enable/disable a-channel write (0/1)
 
-### <stencil> 
+### Tag **stencil**
 * `status` - enable/disable (0/1)
 * `cmp` - (`never`, `less`, `equal`, `lessequal`, `notequal`, `greater`, `greaterequal`, `always`)
 * `mask` - count (number)
@@ -85,11 +84,11 @@ end
 * `pass` - (`keep`, `zero`, `replace`, `incrsat`, `decrsat`, `invert`, `incr`, `decr`)
 * `zfail` - (`keep`, `zero`, `replace`, `incrsat`, `decrsat`, `invert`, `incr`, `decr`)
 
-#### <ref> 
+#### Tag **ref**
 * `value` - value (number)
 
-### <texture>
+### Tag **texture**
 * `name` - texture name
 
-### <sampler>
+### Tag **sampler**
 * `name` - sampler name
