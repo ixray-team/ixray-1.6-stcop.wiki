@@ -92,3 +92,8 @@ end
 
 ### Tag **sampler**
 * `name` - sampler name
+
+### Tag **cull_mode**
+* `mode` - (`none`, `cw`, `ccw`)
+
+
