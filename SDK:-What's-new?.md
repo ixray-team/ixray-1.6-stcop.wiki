@@ -30,7 +30,7 @@
 ![image](https://github.com/user-attachments/assets/09c7ded8-7ab6-43c3-a548-a5ec45cb472a)
 
 ## Gizmo
-Реализовано полноценное управление объектами из манимулятор [ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo/)
+Реализовано полноценное управление объектами через манимулятор [ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo/)
 
 ![image](https://github.com/user-attachments/assets/f1d94803-8f95-45f5-a2ef-a9fbf45b8b94)
 
