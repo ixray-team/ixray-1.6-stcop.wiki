@@ -27,3 +27,8 @@
  Параметры локации вынесены в отдельное окно, которое можно открыть **"Scene -> World Properties"**: 
 
 ![image](https://github.com/user-attachments/assets/47cf2f38-12de-4165-b4c1-24b4d2bbadf0)
+
+## Object Reference
+**Object Reference** - это система, позволяющая менять параметры объекта на уровне, не изменяя основную модель (.object). 
+
+![image](https://github.com/user-attachments/assets/99bb71a2-c996-41d1-a69c-c275c3fcb693)
