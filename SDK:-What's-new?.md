@@ -50,6 +50,11 @@
 
 ![image](https://github.com/user-attachments/assets/8a6df6e3-a0ab-49e2-8fa1-6d3972932134)
 
+## Dialogs 
+Старые диалоговые окна Windows были заменены Win7 (и выше) аналогами
+
+![image](https://github.com/user-attachments/assets/7bfa8457-b674-4403-9be2-45bef1a6ed2a)
+
 ## World Properties
  Параметры локации вынесены в отдельное окно, которое можно открыть **"Scene -> World Properties"**: 
 
