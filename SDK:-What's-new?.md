@@ -31,4 +31,6 @@
 ## Object Reference
 **Object Reference** - это система, позволяющая менять параметры объекта на уровне, не изменяя основную модель (.object). 
 
-![image](https://github.com/user-attachments/assets/99bb71a2-c996-41d1-a69c-c275c3fcb693)
+![image](https://github.com/user-attachments/assets/97b2b381-ea8f-4149-be57-84bd4d8110f6)
+
+## 
