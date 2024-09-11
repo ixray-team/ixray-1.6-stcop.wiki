@@ -83,3 +83,8 @@
 * Dynamic Light [(YouTube)](https://www.youtube.com/watch?v=EI3NBB-dfb0)
 * Sound Environments [(YouTube)](https://www.youtube.com/watch?v=-r738Zd1zlE)
 * Particles (+ Distort)
+
+## Puddles
+Puddles -> Это динамические лужи, появляющиеся при дожде. Компиляция: **"Compile -> Make -> Make Puddles"**
+
+![image](https://github.com/user-attachments/assets/706028ce-1bea-4a1b-882a-a8fff206230e)
