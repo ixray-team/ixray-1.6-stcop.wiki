@@ -10,3 +10,14 @@
 * Наши изменения 
 
 **Конкретно что и кому принадлежит описывается в чейнжлоге!**
+
+## Interface
+### Docking 
+Добавлена поддержка докинга, благодаря чему можно кастомизировать положения окон.
+
+![image](https://github.com/user-attachments/assets/ffc0eefe-bf84-48b4-a1bc-91b8d29452e2)
+
+## World Properties
+ Параметры локации вынесены в отдельное окно, которое можно открыть "Scene -> World Properties": 
+
+![image](https://github.com/user-attachments/assets/47cf2f38-12de-4165-b4c1-24b4d2bbadf0)
