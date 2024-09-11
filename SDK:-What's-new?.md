@@ -52,3 +52,15 @@
 **Content Browser -** окно для работы с объектами. Позволяет помещать **объекты/группы/spawn элементы** на сцену, конвертировать .tga в .dds, удалять файлы. **(Находится в разработке)**
 
 [YouTube](https://www.youtube.com/watch?v=wAazMqGHhxo)
+
+## Play in Editor (PIE)
+ PIE - система запуска симуляции на уровне внутри редактора. Для запуска режима требуется скомпилированный CForm, AI Map, Spawn Elements. При запуске PIE автоматически происходит валидация, однако, её можно провести вручную, сделав "Make Game" (для Spawn Elements) или же использовать данные кнопки: 
+
+![image](https://github.com/user-attachments/assets/554b4bbf-af25-42e5-a8f7-c1c4702b54bc)
+
+На текущий момент реализовано:
+* A-Life
+* Weather
+* Dynamic Light [(YouTube)](https://www.youtube.com/watch?v=EI3NBB-dfb0)
+* Sound Environments [(YouTube)](https://www.youtube.com/watch?v=-r738Zd1zlE)
+* Particles (+ Distort)
