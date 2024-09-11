@@ -16,8 +16,14 @@
 Добавлена поддержка докинга, благодаря чему можно кастомизировать положения окон.
 
 ![image](https://github.com/user-attachments/assets/ffc0eefe-bf84-48b4-a1bc-91b8d29452e2)
+### Theme
+![image](https://github.com/user-attachments/assets/d6a06646-0e67-448b-8c24-dca66ceb8214)
+
+Во вкладке **"Windows -> Theme"** можно открыть редактор интерфейса приложения, чтоб настроить его цвета на свой вкус:
+
+![image](https://github.com/user-attachments/assets/8a6df6e3-a0ab-49e2-8fa1-6d3972932134)
 
 ## World Properties
- Параметры локации вынесены в отдельное окно, которое можно открыть "Scene -> World Properties": 
+ Параметры локации вынесены в отдельное окно, которое можно открыть **"Scene -> World Properties"**: 
 
 ![image](https://github.com/user-attachments/assets/47cf2f38-12de-4165-b4c1-24b4d2bbadf0)
