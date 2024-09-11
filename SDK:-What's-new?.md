@@ -84,6 +84,10 @@
 * Sound Environments [(YouTube)](https://www.youtube.com/watch?v=-r738Zd1zlE)
 * Particles (+ Distort)
 
+## Level Type: FreeMP
+![image](https://github.com/user-attachments/assets/eec33ede-4625-4e23-ad97-fe650f3b911b)
+
+`FreeMP` - тип уровня для игры в режиме **Free MP**, представляющего свободную многопользовательскую игру. (Совместимо с OMP)
 ## Puddles
 Puddles -> Это динамические лужи, появляющиеся при дожде. Компиляция: **"Compile -> Make -> Make Puddles"**
 
