@@ -34,4 +34,8 @@
 ![image](https://github.com/user-attachments/assets/97b2b381-ea8f-4149-be57-84bd4d8110f6)
 
 ## Content Browser
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wAazMqGHhxo?si=WbvQSaG6FOkesKje" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+![image](https://github.com/user-attachments/assets/6d91d60f-671f-41ff-ae15-c4ba03ab6594)
+
+**Content Browser -** окно для работы с объектами. Позволяет помещать объекты/группы/спавн элементы на сцену, конвертировать .tga в .dds, удалять файлы. **(Находится в разработке)**
+
+[YouTube](https://www.youtube.com/watch?v=wAazMqGHhxo)
