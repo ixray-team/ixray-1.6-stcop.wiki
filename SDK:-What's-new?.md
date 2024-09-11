@@ -33,6 +33,14 @@
 ### Docking 
 Добавлена поддержка докинга, благодаря чему можно кастомизировать положения окон.
 
+## Gizmo
+Реализовано полноценное управление объектами из манимулятор [ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo/)
+
+![image](https://github.com/user-attachments/assets/f1d94803-8f95-45f5-a2ef-a9fbf45b8b94)
+
+Старую модель управления можно включить в настройках SDK: **"Preference -> Viewport -> Buttons"**
+![image](https://github.com/user-attachments/assets/b3369494-15df-49c2-ab67-2a8848359c90)
+
 ![image](https://github.com/user-attachments/assets/ffc0eefe-bf84-48b4-a1bc-91b8d29452e2)
 ### Theme
 ![image](https://github.com/user-attachments/assets/d6a06646-0e67-448b-8c24-dca66ceb8214)
