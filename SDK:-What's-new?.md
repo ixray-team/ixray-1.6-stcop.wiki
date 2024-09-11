@@ -24,6 +24,11 @@
 * Режим групп сглаживания из 0.4 SDK 
 * Поддержка групп сглаживаний по Normal Map
 
+## Image Editor
+* Поддержка BC7
+
+![image](https://github.com/user-attachments/assets/09c7ded8-7ab6-43c3-a548-a5ec45cb472a)
+
 ## Interface
 ### Docking 
 Добавлена поддержка докинга, благодаря чему можно кастомизировать положения окон.
