@@ -83,6 +83,9 @@
 * Dynamic Light [(YouTube)](https://www.youtube.com/watch?v=EI3NBB-dfb0)
 * Sound Environments [(YouTube)](https://www.youtube.com/watch?v=-r738Zd1zlE)
 * Particles (+ Distort)
+* Screen Space Shadows
+
+![image](https://github.com/user-attachments/assets/052b801c-2888-4de2-82d6-575876c6e0ab)
 
 ## Level Type: FreeMP
 ![image](https://github.com/user-attachments/assets/eec33ede-4625-4e23-ad97-fe650f3b911b)
