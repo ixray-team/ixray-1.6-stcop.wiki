@@ -20,9 +20,9 @@
 * Увеличена LOD карта до 4096x4096
 * Снято ограничение на Wallmarks
 * Level Editor не режет мелкие полигоны 
-* Поддержка 32битных анимаций 
-* Режим групп сглаживания из 0.4 SDK 
-* Поддержка групп сглаживаний по Normal Map
+* Поддержка 32-битных анимаций 
+* Actor Editor: Режим групп сглаживания из 0.4 SDK 
+* Actor Editor: Поддержка групп сглаживаний по Normal Map
 
 ## Image Editor
 * Поддержка BC7
@@ -86,6 +86,18 @@
 * Screen Space Shadows
 
 ![image](https://github.com/user-attachments/assets/052b801c-2888-4de2-82d6-575876c6e0ab)
+
+## Различные кнопки
+### Recalculate Portals
+Удаляет существующие порталы и создаёт их заново.
+
+![image](https://github.com/user-attachments/assets/9f267fc6-f1ca-4acb-af4b-89f71a275828)
+
+### Hot-Key: Dublicate
+Создаёт копию выделенного объекта в том же месте. (Быстрая операция копировать-вставить)
+
+![image](https://github.com/user-attachments/assets/cbe0c71a-ed13-4b6b-9fd8-d613f947a1c8)
+
 
 ## Level Type: FreeMP
 ![image](https://github.com/user-attachments/assets/eec33ede-4625-4e23-ad97-fe650f3b911b)
