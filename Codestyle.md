@@ -7,7 +7,7 @@
 | C Header file   | (name).h   |-| Lua script code | (name).script |
 
 # Copyright Notice
-Every new file should have this line at the header of file
+Every new file can have this line at the header of file
 ```
 //////////////////////////////////////////////////////////
 // Desc   : {Description of file}
