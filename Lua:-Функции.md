@@ -326,4 +326,143 @@ Fvector GetLastPosition();
   print("Последняя позиция: " .. lastPosition.x .. ", " .. lastPosition.y .. ", " .. lastPosition.z)
   ```
 
-<details>
+</details>
+
+## CScriptGameObject
+
+* Функции
+
+```cpp
+bool ActorIsJump();
+//-- Проверяет, в прыжке ли актер в данный момент.
+
+float GetActorMaxWeight() const;
+//-- Возвращает максимальный вес, который актер может нести.
+
+void SetActorMaxWeight(float max_weight);
+//-- Устанавливает максимальный вес, который актер может нести.
+
+float GetActorMaxWalkWeight() const;
+//-- Возвращает максимальный вес, при котором актер может передвигаться.
+
+void SetActorMaxWalkWeight(float max_walk_weight);
+//-- Устанавливает максимальный вес, при котором актер может передвигаться.
+
+float GetAdditionalMaxWeight() const;
+//-- Возвращает дополнительный вес, который костюм актера позволяет нести сверх стандартного лимита.
+
+void SetAdditionalMaxWeight(float add_max_weight);
+//-- Устанавливает дополнительный вес, который костюм актера позволяет нести сверх стандартного лимита.
+
+float GetAdditionalMaxWalkWeight() const;
+//-- Возвращает дополнительный вес, при котором актер может передвигаться.
+
+void SetAdditionalMaxWalkWeight(float add_max_walk_weight);
+//-- Устанавливает дополнительный вес, при котором актер может передвигаться.
+
+float GetTotalWeight() const;
+//-- Возвращает суммарный вес инвентаря актера.
+
+float Weight() const;
+//-- Возвращает вес конкретного предмета.
+
+float GetActorJumpSpeed() const;
+//-- Возвращает скорость прыжка актера.
+
+void SetActorJumpSpeed(float jump_speed);
+//-- Устанавливает скорость прыжка актера.
+
+float GetActorSprintKoef() const;
+//-- Возвращает коэффициент спринта актера.
+
+void SetActorSprintKoef(float sprint_koef);
+//-- Устанавливает коэффициент спринта актера.
+
+float GetActorRunCoef() const;
+//-- Возвращает коэффициент бега актера.
+
+void SetActorRunCoef(float run_coef);
+//-- Устанавливает коэффициент бега актера.
+
+float GetActorRunBackCoef() const;
+//-- Возвращает коэффициент бега назад актера.
+
+void SetActorRunBackCoef(float run_back_coef);
+//-- Устанавливает коэффициент бега назад актера.
+```
+
+<details> 
+  <summary>Примеры</summary>
+
+  ```lua
+  -- Пример использования ActorIsJump
+  if actor:ActorIsJump() then
+      print("Актер прыгает")
+  end
+
+  -- Пример использования GetActorMaxWeight
+  local maxWeight = actor:GetActorMaxWeight()
+  print("Максимальный вес актера: " .. maxWeight)
+
+  -- Пример использования SetActorMaxWeight
+  actor:SetActorMaxWeight(100.0)
+
+  -- Пример использования GetActorMaxWalkWeight
+  local maxWalkWeight = actor:GetActorMaxWalkWeight()
+  print("Максимальный вес для ходьбы: " .. maxWalkWeight)
+
+  -- Пример использования SetActorMaxWalkWeight
+  actor:SetActorMaxWalkWeight(80.0)
+
+  -- Пример использования GetAdditionalMaxWeight
+  local additionalWeight = actor:GetAdditionalMaxWeight()
+  print("Дополнительный вес: " .. additionalWeight)
+
+  -- Пример использования SetAdditionalMaxWeight
+  actor:SetAdditionalMaxWeight(20.0)
+
+  -- Пример использования GetAdditionalMaxWalkWeight
+  local additionalWalkWeight = actor:GetAdditionalMaxWalkWeight()
+  print("Дополнительный вес для ходьбы: " .. additionalWalkWeight)
+
+  -- Пример использования SetAdditionalMaxWalkWeight
+  actor:SetAdditionalMaxWalkWeight(15.0)
+
+  -- Пример использования GetTotalWeight
+  local totalWeight = actor:GetTotalWeight()
+  print("Суммарный вес инвентаря: " .. totalWeight)
+
+  -- Пример использования Weight
+  local itemWeight = actor:Weight()
+  print("Вес предмета: " .. itemWeight)
+
+  -- Пример использования GetActorJumpSpeed
+  local jumpSpeed = actor:GetActorJumpSpeed()
+  print("Скорость прыжка актера: " .. jumpSpeed)
+
+  -- Пример использования SetActorJumpSpeed
+  actor:SetActorJumpSpeed(5.0)
+
+  -- Пример использования GetActorSprintKoef
+  local sprintKoef = actor:GetActorSprintKoef()
+  print("Коэффициент спринта: " .. sprintKoef)
+
+  -- Пример использования SetActorSprintKoef
+  actor:SetActorSprintKoef(1.5)
+
+  -- Пример использования GetActorRunCoef
+  local runCoef = actor:GetActorRunCoef()
+  print("Коэффициент бега: " .. runCoef)
+
+  -- Пример использования SetActorRunCoef
+  actor:SetActorRunCoef(1.2)
+
+  -- Пример использования GetActorRunBackCoef
+  local runBackCoef = actor:GetActorRunBackCoef()
+  print("Коэффициент бега назад: " .. runBackCoef)
+
+  -- Пример использования SetActorRunBackCoef
+  actor:SetActorRunBackCoef(0.8)
+  ```
+
+</details>
