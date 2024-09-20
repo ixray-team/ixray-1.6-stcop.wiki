@@ -75,7 +75,7 @@ for(auto It = alife_object.begin(); It != alife_object.end(); It++)
 * Friend classes should be avoided if possible
 * Overrided virtual functions must be specified with keyword `override`
 ```cpp
-virutal void SomeFunc() override;
+virtual void SomeFunc() override;
 ```
 * Using `nullptr` is mandatory everywhere where it can be used
 * Use strong typed enums, if possible
