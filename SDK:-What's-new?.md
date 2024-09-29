@@ -49,6 +49,10 @@
 Во вкладке **"Windows -> Theme"** можно открыть редактор интерфейса приложения, чтоб настроить его цвета на свой вкус:
 
 ![image](https://github.com/user-attachments/assets/8a6df6e3-a0ab-49e2-8fa1-6d3972932134)
+## Actor Editor: Skip Optimization
+Возможность пропуска оптимизации для динамики 
+
+![image](https://github.com/user-attachments/assets/63cfa5a5-d259-4693-b1a4-97fec0d59130)
 
 ## Dialogs 
 Старые диалоговые окна Windows были заменены Win7 (и выше) аналогами
