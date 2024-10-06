@@ -29,6 +29,15 @@
 
 ![image](https://github.com/user-attachments/assets/09c7ded8-7ab6-43c3-a548-a5ec45cb472a)
 
+## Компиляция
+Добавлена поддержка запуска компиляторов из Level Editor'a. 
+
+![image](https://github.com/user-attachments/assets/67a4c4be-6ea7-4b25-b482-6ad2be7b3285)
+
+* Так же пути для компилятора можно указать в настройках: 
+
+![image](https://github.com/user-attachments/assets/db08d18b-0248-44e3-ae78-b324662c6aa3)
+
 ## Gizmo
 Реализовано полноценное управление объектами через манимулятор [ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo/)
 
