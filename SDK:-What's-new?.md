@@ -29,6 +29,11 @@
 
 ![image](https://github.com/user-attachments/assets/09c7ded8-7ab6-43c3-a548-a5ec45cb472a)
 
+## Кубический env_mod
+* Добавлена поддержка кубического env_mod
+
+![image](https://github.com/user-attachments/assets/1c4b5a2b-70af-40b9-93de-c9c29b924a24)
+
 ## Компиляция
 Добавлена поддержка запуска компиляторов из Level Editor'a. 
 
