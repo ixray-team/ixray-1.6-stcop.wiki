@@ -24,6 +24,11 @@
 * Actor Editor: Режим групп сглаживания из 0.4 SDK 
 * Actor Editor: Поддержка групп сглаживаний по Normal Map
 
+## Lock Object 
+Восстановлен функционал __Lock Object__ из 0.5/0.6 SDK
+
+![image](https://github.com/user-attachments/assets/0304126a-3d92-43b8-b529-7d8101595153)
+
 ## Image Editor
 * Поддержка BC7
 
@@ -84,9 +89,20 @@
 ![image](https://github.com/user-attachments/assets/97b2b381-ea8f-4149-be57-84bd4d8110f6)
 
 ## Content Browser
-![image](https://github.com/user-attachments/assets/6d91d60f-671f-41ff-ae15-c4ba03ab6594)
+![image](https://github.com/user-attachments/assets/4d619049-933d-4a36-ba1d-592d9e253807)
 
 **Content Browser -** окно для работы с объектами. Позволяет помещать **объекты/группы/spawn элементы** на сцену, конвертировать .tga в .dds, удалять файлы. **(Находится в разработке)**
+
+__Текущий функционал:__
+* Конвертация TGA <-> PNG
+* Конвертация DDS -> TGA
+* Конвертация DDS -> PNG
+* Открытие уровней
+* Удаление файлов
+* Копирование файлов (с учётом thm)
+* Открытие TGA для преобразования в DDS
+* Поиск по файлам/спавн элементам
+* Перемещение файлов/спавн элементов на вьюпорт путём Drag-n-Drop'a.
 
 [YouTube](https://www.youtube.com/watch?v=wAazMqGHhxo)
 
@@ -115,7 +131,6 @@
 Создаёт копию выделенного объекта в том же месте. (Быстрая операция копировать-вставить)
 
 ![image](https://github.com/user-attachments/assets/cbe0c71a-ed13-4b6b-9fd8-d613f947a1c8)
-
 
 ## Level Type: FreeMP
 ![image](https://github.com/user-attachments/assets/eec33ede-4625-4e23-ad97-fe650f3b911b)
