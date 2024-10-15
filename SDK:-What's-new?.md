@@ -34,6 +34,12 @@
 
 ![image](https://github.com/user-attachments/assets/09c7ded8-7ab6-43c3-a548-a5ec45cb472a)
 
+## Library Editor
+* Убран экспорт в LWO
+* Добавлен собственный вьюпорт для работы с объектами 
+
+![image](https://github.com/user-attachments/assets/f73299f6-4326-4777-958f-dbd7a2211f38)
+
 ## Кубический env_mod
 * Добавлена поддержка кубического env_mod
 
