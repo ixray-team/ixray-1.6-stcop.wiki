@@ -148,6 +148,11 @@ __Текущий функционал:__
 
 ![image](https://github.com/user-attachments/assets/052b801c-2888-4de2-82d6-575876c6e0ab)
 
+## PostProcess Editor
+* Был перемещён в **Actor Editor -> Windows -> Post Process**
+
+![image](https://github.com/user-attachments/assets/75b3fd37-80ea-4163-939f-d06aa245ee0f)
+
 ## Различные кнопки
 ### Recalculate Portals
 Удаляет существующие порталы и создаёт их заново.
