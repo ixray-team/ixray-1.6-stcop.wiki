@@ -152,6 +152,7 @@
 
 <details>
 <summary>Content Browser</summary>
+
 ![image](https://github.com/user-attachments/assets/4d619049-933d-4a36-ba1d-592d9e253807)
 
 **Content Browser -** окно для работы с объектами. Позволяет помещать **объекты/группы/spawn элементы** на сцену, конвертировать .tga в .dds, удалять файлы. **(Находится в разработке)**
