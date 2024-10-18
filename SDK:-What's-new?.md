@@ -34,6 +34,9 @@
 
 ![image](https://github.com/user-attachments/assets/09c7ded8-7ab6-43c3-a548-a5ec45cb472a)
 
+* Следующие MIP фильтры не поддерживаются:
+> Gaussian, Sinc, Bessel, Hanning, Hamming, Blackman
+
 ## Library Editor
 * Убран экспорт в LWO
 * Добавлен собственный вьюпорт для работы с объектами 
