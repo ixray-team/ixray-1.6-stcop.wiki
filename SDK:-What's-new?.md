@@ -71,6 +71,7 @@
 
 <details>
 <summary>Viewbox </summary>
+
 ![image](https://github.com/user-attachments/assets/41d39c8e-9424-4c8b-a1d2-628aee2fa897)
 
 Вьюбокс для отображения направления камеры, относительно 0.0.0
