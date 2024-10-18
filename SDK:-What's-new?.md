@@ -89,6 +89,7 @@
 
 <details>
 <summary>Gizmo</summary>
+
 Реализовано полноценное управление объектами через манимулятор [ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo/)
 
 ![image](https://github.com/user-attachments/assets/f1d94803-8f95-45f5-a2ef-a9fbf45b8b94)
