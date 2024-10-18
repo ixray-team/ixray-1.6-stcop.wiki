@@ -40,6 +40,12 @@
 
 ![image](https://github.com/user-attachments/assets/f73299f6-4326-4777-958f-dbd7a2211f38)
 
+## Particles Editor
+* Исправлен Distor рендер 
+
+![image](https://github.com/user-attachments/assets/8557389e-86fe-47f9-9519-77365ffdb7f2)
+
+
 ## Кубический env_mod
 * Добавлена поддержка кубического env_mod
 
@@ -63,9 +69,17 @@
 
 ![image](https://github.com/user-attachments/assets/f1d94803-8f95-45f5-a2ef-a9fbf45b8b94)
 
-Старую модель управления можно включить в настройках SDK: **"Preference -> Viewport -> Buttons"**
+* Старую модель управления можно включить в настройках SDK: **"Preference -> Viewport -> Buttons"**
 
 ![image](https://github.com/user-attachments/assets/b3369494-15df-49c2-ab67-2a8848359c90)
+
+* Скейл по боксу для статических объектов и шейпов 
+
+![image](https://github.com/user-attachments/assets/4a2359e4-a071-4a7b-936c-c0e4e4a9bc06)
+
+* Для сферических шейпов используется скейл по радиусу
+
+![image](https://github.com/user-attachments/assets/a9b41216-8b9c-450a-bb0d-80076ba3521c)
 
 ## Interface
 ### Docking 
