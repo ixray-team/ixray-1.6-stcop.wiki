@@ -56,7 +56,7 @@
 <details>
 <summary>Particles Editor</summary>
 
-* Исправлен Distor рендер 
+* Исправлен Distort рендер 
 
 ![image](https://github.com/user-attachments/assets/8557389e-86fe-47f9-9519-77365ffdb7f2)
 </details>
