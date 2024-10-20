@@ -35,6 +35,7 @@
 
 <details>
 <summary>Thumbnail View</summary>
+
 **Thumbnail View** - утилита для быстрого редактирования `.thm` файлов, без загрузки ресурса (`.tga`, `.object`, etc)
 
 ![image](https://github.com/user-attachments/assets/ce8cf625-f92d-4335-95f2-6ce952a69d7d)
