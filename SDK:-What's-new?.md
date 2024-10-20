@@ -137,10 +137,13 @@
 
 <details>
 <summary>World Properties</summary>
+
  Параметры локации вынесены в отдельное окно, которое можно открыть **"Scene -> World Properties"**: 
 
 ![image](https://github.com/user-attachments/assets/47cf2f38-12de-4165-b4c1-24b4d2bbadf0)
 </details>
+
+![image](https://github.com/user-attachments/assets/6b1f1045-66f1-430a-a935-ed69ed6241cb)
 
 <details>
 <summary>Object Reference</summary>
