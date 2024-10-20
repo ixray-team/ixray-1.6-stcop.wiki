@@ -34,6 +34,17 @@
 </details>
 
 <details>
+<summary>Thumbnail View</summary>
+**Thumbnail View** - утилита для быстрого редактирования `.thm` файлов, без загрузки ресурса (`.tga`, `.object`, etc)
+
+![image](https://github.com/user-attachments/assets/ce8cf625-f92d-4335-95f2-6ce952a69d7d)
+
+1. Включить отображение `.thm` в __Content Browser__
+2. Выбрать файл (левый клик)
+3. Сохранить свои изменения или закрыть окно/открыть другой файл для отмены изменений
+</details>
+
+<details>
 <summary>Image Editor</summary>
 
 * Поддержка BC7
