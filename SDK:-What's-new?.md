@@ -26,6 +26,12 @@
 
 ## Основные изменения 
 <details>
+<summary>Random Append</summary>
+
+Добавлена возможность загрузки и сохранения настроек кисти **"Random Append"**
+![image](https://github.com/user-attachments/assets/535bd6fc-bb38-4a6a-935f-673aadc9a379)
+</details>
+<details>
 <summary>Lock Object</summary>
 
 Восстановлен функционал __Lock Object__ из 0.5/0.6 SDK
