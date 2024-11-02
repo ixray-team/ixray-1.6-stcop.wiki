@@ -26,6 +26,9 @@
 * Actor Editor: Режим групп сглаживания из 0.4 SDK 
 * Actor Editor: Поддержка групп сглаживаний по **Normal Map**
 * Level Editor: Восстановлено сообщение при отсутствии модели при загрузке уровня 
+* Level Editor: Исправлен кривой вывод имени в ошибке `EParticlesObject: '' not found in library`
+* Level Editor: Добавлена возможность пропуска различных ошибок по отсутствию ассетов
+* Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 
 ## Основные изменения 
 <details>
