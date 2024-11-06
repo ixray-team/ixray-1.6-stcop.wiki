@@ -62,6 +62,7 @@ void iterate_installed_upgrades();
 ```
 * Other
 ```cpp
+void set_character_icon(icon)               //-- Установить иконку актера
 void iterate_feel_touch(function bool(id)); //-- Перебирать объекты вокруг актера до нахождения нужного
 void hide_detector();                       //-- Убрать детектор
 bool IsOnBelt(obj);                         //-- Проверить предмет на поясе
@@ -475,3 +476,11 @@ void SetActorRunBackCoef(float run_back_coef);
   ```
 
 </details>
+
+## ActorMenu
+```lua
+ActorMenu.get_pda_menu()   //-- Получить UI класс ПДА
+ActorMenu.get_actor_menu() //-- Получить UI класс Актера
+ActorMenu.get_menu_mode()  //-- Получить ID текущего UI
+ActorMenu.get_maingame()   //-- Получить ID класс maingame
+```
