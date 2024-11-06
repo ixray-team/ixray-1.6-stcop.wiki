@@ -484,3 +484,8 @@ ActorMenu.get_actor_menu() //-- Получить UI класс Актера
 ActorMenu.get_menu_mode()  //-- Получить ID текущего UI
 ActorMenu.get_maingame()   //-- Получить ID класс maingame
 ```
+
+## CUIListBox
+```cpp
+void SetSelectedIndex(id) //-- Выделить элемент
+```
