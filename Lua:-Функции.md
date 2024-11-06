@@ -4,6 +4,11 @@ bool IsDedicated(); //-- Скрипт был вызван на Dedicated сер�
 bool OnClient();    //-- Скрипт был вызван на стороне клиента 
 bool OnServer();    //-- Скрипт был вызван на стороне сервера
 ```
+## player_hud
+```cpp
+void show_legs(bool) //-- показать/скрыть ноги
+```
+
 ## CActor
 ### Новое
 * Статус ГГ
@@ -26,12 +31,12 @@ void set_booster_time(number, EBoostParams);    //-- Установить вре
 ```
 * Тень от ГГ
 ```cpp
-bool is_actor_shadow();  //-- Проверить включена ли тень от ГГ
+bool is_actor_shadow();      //-- Проверить включена ли тень от ГГ
 void set_actor_shadow(bool); //-- Включить/выключить тень от ГГ
 ```
 * Движение
 ```cpp
-bool get_movement_state(EMovementStates, EMoveCommand); //-- Получить состояние движения актора (стейт, команда)
+bool get_movement_state(EMovementStates, EMoveCommand);       //-- Получить состояние движения актора (стейт, команда)
 void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние актора (стейт, команда, статус)
 ```
 ## CoC Extended
@@ -69,7 +74,7 @@ int AmmoBoxSize();                          //-- Получить кол-во п
 ```cpp
 void AddFuel(float);   //-- Добавить топливо (с учётом предела m_fuel_tank)
 property fuel;         //-- Свойство объекта: текущее топливо
-property fuel_tank;  //-- Свойство объекта: размер топливного бака
+property fuel_tank;    //-- Свойство объекта: размер топливного бака
 ```
 
 ## CLevel
@@ -117,7 +122,7 @@ call_error()    --// Вызвать ошибку при сохранении (о
 ```
 ## [animslot](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-%D0%90%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%B8)
 ```lua
-animslot::play(section, anim) //-- Проиграть анимацию на худе 
+animslot.play(section, anim) //-- Проиграть анимацию на худе 
 ```
 
 ## [CEatableItem](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Используемые-предметы)
