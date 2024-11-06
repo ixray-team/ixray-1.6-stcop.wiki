@@ -99,7 +99,8 @@ AddHudMessage(string) -- Вывести сообщение на экран
 
 ## alife_simulator
 ```lua
-teleport_object(id, game_vertex_id, level_vertex_id, position) -- Переместить alife объект 
+jump_to_level(name)                    //-- Переместить актера на локацию 
+teleport_object(id, gv_id, lv_id, pos) //-- Переместить alife объект 
 iterate_info(id, function)
 reprocess_spawn(sobj) 
 set_objects_per_update(count)
