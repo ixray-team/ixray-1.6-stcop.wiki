@@ -23,6 +23,7 @@
 * Level Editor: Поддержка 32 **rpoint** _(Поддержка OMP)_
 * Level Editor: Увеличена **LOD** карта до 4096x4096
 * Level Editor: Увеличено кол-во **Details** до 512 
+* Level Editor: **Details** сохраняются в DXT5
 * Level Editor: Снято ограничение на **Wallmarks**
 * Level Editor: Убрано отсечение мелких полигонов
 * Level Editor: Восстановлено сообщение при отсутствии модели при загрузке уровня 
@@ -95,6 +96,13 @@
 ![image](https://github.com/user-attachments/assets/1c4b5a2b-70af-40b9-93de-c9c29b924a24)
 </details>
 
+<details>
+<summary>Minimap Editor</summary>
+
+![image](https://github.com/user-attachments/assets/12f1450d-a278-495c-a69e-890e6e62a99a)
+
+Полностью функциональный редактор UI карты
+</details>
 <details>
 <summary>Viewbox </summary>
 
