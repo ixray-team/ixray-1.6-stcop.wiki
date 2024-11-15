@@ -20,6 +20,7 @@
 * Actor Editor: Поддержка 32-битных анимаций 
 * Actor Editor: Режим групп сглаживания из 0.4 SDK 
 * Actor Editor: Поддержка групп сглаживаний по **Normal Map**
+* Actor Editor: Возможность создать Link кость с привязкой статического меша на неё 
 * Level Editor: Поддержка 32 **rpoint** _(Поддержка OMP)_
 * Level Editor: Увеличена **LOD** карта до 4096x4096
 * Level Editor: Увеличено кол-во **Details** до 512 
@@ -40,6 +41,20 @@
 Добавлена возможность загрузки и сохранения настроек кисти **"Random Append"**
 ![image](https://github.com/user-attachments/assets/535bd6fc-bb38-4a6a-935f-673aadc9a379)
 </details>
+
+<details>
+<summary>Detail Object List</summary>
+* Поддержка D&D из __Content Browser__
+
+![image](https://github.com/user-attachments/assets/dd0f771e-cb3a-4e3f-94ce-4997bdbc6db2)
+
+* Превью detail маски
+* Append Color Index по пипетке на превью маски
+
+![image](https://github.com/user-attachments/assets/ba58b231-8cf6-4fd1-bdb7-04893f512ddc)
+
+</details>
+
 <details>
 <summary>Lock Object</summary>
 
