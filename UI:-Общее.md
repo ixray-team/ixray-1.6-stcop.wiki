@@ -1,6 +1,6 @@
 ## Общее
 ### UIZoneMap
-* Добавлена поддержка квадратной миникарты, как в ЧН/ЗП.
+* Добавлена поддержка квадратной миникарты, как в ЧН/ТЧ.
 
 ![image](https://github.com/user-attachments/assets/9473739e-71c0-4d11-8dd9-6a1322901095)
 ### UIDoubleProgressBar 
