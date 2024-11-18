@@ -20,7 +20,7 @@
 * Actor Editor: Поддержка 32-битных анимаций 
 * Actor Editor: Режим групп сглаживания из 0.4 SDK 
 * Actor Editor: Поддержка групп сглаживаний по **Normal Map**
-* Actor Editor: Возможность создать Link кость с привязкой статического меша на неё 
+* Actor Editor: Возможность [создать Link кость с привязкой статического меша](https://www.youtube.com/watch?v=ibvCIYcw6Jc) на неё
 * Level Editor: Поддержка 32 **rpoint** _(Поддержка OMP)_
 * Level Editor: Увеличена **LOD** карта до 4096x4096
 * Level Editor: Увеличено кол-во **Details** до 512 
