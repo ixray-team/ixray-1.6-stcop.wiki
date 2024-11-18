@@ -30,6 +30,7 @@
 * Level Editor: Восстановлено сообщение при отсутствии модели при загрузке уровня 
 * Level Editor: Исправлен кривой вывод имени в ошибке `EParticlesObject: '' not found in library`
 * Level Editor: Добавлена возможность пропуска различных ошибок по отсутствию ассетов
+* Level Editor: Добавлена поддержка user.ltx и шейдерного кэша
 * Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
 * Particles Editor: возможность сохранить с пропуском невалидных партиклов
