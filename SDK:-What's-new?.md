@@ -16,6 +16,7 @@
 * * Actor Editor: Engine Mode
 * * Level Editor: PIE
 * Поддержка 127 костей для динамических моделей
+* * Первые 75 костей обрабатываются на GPU в режиме __Editor__
 * Shader Editor: Увеличено кол-во элементов **Step Sounds** до 16 _(Поддержка IWP)_
 * Actor Editor: Поддержка 32-битных анимаций 
 * Actor Editor: Режим групп сглаживания из 0.4 SDK 
