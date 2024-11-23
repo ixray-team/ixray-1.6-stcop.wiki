@@ -62,7 +62,13 @@ void iterate_installed_upgrades();
 ```
 * Other
 ```cpp
-void set_character_icon(icon)               //-- Установить иконку актера
+void set_character_icon(icon)               //-- Установить иконку персонажа
+void change_character_rank(char_rank)       //-- Установить ранг персонажа
+LPCSTR character_name()                     //-- Узнать имя персонажа
+LPCSTR character_icon()                     //-- Узнать иконку персонажа
+void set_rank(rank)                         //-- Установить ранг персонажа
+void set_profile_name(profile)              //-- Установить профиль персонажа
+void set_character_name(name)               //-- Установить имя персонажа
 void iterate_feel_touch(function bool(id)); //-- Перебирать объекты вокруг актера до нахождения нужного
 void hide_detector();                       //-- Убрать детектор
 bool IsOnBelt(obj);                         //-- Проверить предмет на поясе
