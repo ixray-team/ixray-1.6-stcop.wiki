@@ -1,23 +1,15 @@
 ## Общее
-### UIZoneMap
-* Добавлена поддержка квадратной миникарты, как в ЧН/ТЧ.
 
-![image](https://github.com/user-attachments/assets/9473739e-71c0-4d11-8dd9-6a1322901095)
-### UIDoubleProgressBar 
+### CUICursor
+* Добавлена возможность настройки UI элемента. Подробности смотреть в ```cursor.xml```
+
+### CUIDoubleProgressBar 
 * Поддержка установки диапазона минимального <-> максимального цвета 
 ```xml
 <first_min_color color="pda_red" />
 <first_middle_color color="pda_green" />
 <first_max_color color="pda_red" />
 ```
-### CUITrackBar
-* Добавлена возможность настройки UI элемента. Подробности смотреть в ```trackbar.xml```
-* Поддержка вывода цифрового показателя значения справа от слайдера при указании атрибута `show_value="1"`
-![image](https://github.com/ixray-team/ixray-1.6-stcop/assets/13867290/d53f08a2-1d18-4942-b669-fd7eb132956f)
-
-### CUICursor
-* Добавлена возможность настройки UI элемента. Подробности смотреть в ```cursor.xml```
-
 ## Информация о предмете 
 ### CUIKnifeParams
 ```xml
@@ -79,3 +71,12 @@
 </knife_params>
 ```
 
+### CUITrackBar
+* Добавлена возможность настройки UI элемента. Подробности смотреть в ```trackbar.xml```
+* Поддержка вывода цифрового показателя значения справа от слайдера при указании атрибута `show_value="1"`
+![image](https://github.com/ixray-team/ixray-1.6-stcop/assets/13867290/d53f08a2-1d18-4942-b669-fd7eb132956f)
+
+### CUIZoneMap
+* Добавлена поддержка квадратной миникарты, как в ЧН/ТЧ.
+
+![image](https://github.com/user-attachments/assets/9473739e-71c0-4d11-8dd9-6a1322901095)
