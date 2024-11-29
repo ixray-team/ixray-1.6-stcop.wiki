@@ -77,6 +77,25 @@
 ![image](https://github.com/ixray-team/ixray-1.6-stcop/assets/13867290/d53f08a2-1d18-4942-b669-fd7eb132956f)
 
 ## Прочее
+### CUIStatic | CUITextWnd
+* Добавлена поддержка смены цвета при наведении курсора на текст, как в билдах ТЧ.
+
+```highlight_text``` - Включить подсветку текста.
+
+```hA``` - альфа-канал подсветки
+
+```hR``` - красный цвет у подсветки
+
+```hG``` - зелёный цвет у подсветки
+
+```hB``` - синий цвет у подсветки
+
+Пример реализации:
+```xml
+        <cap_screenshot_format x="26" y="3" width="108" height="24" highlight_text="1" hA="255" hR="255" hG="0" hB="0">
+            <text r="170" g="170" b="170" font="letterica16" align="r" vert_align="c">ui_mm_screenshot_format</text>
+        </cap_screenshot_format>
+```
 ### CUIMotionIcon
 * Добавлена поддержка ```motion_icon.xml``` из ТЧ.
 
