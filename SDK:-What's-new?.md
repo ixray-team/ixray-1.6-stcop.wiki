@@ -279,3 +279,10 @@ Puddles -> Это динамические лужи, появляющиеся п
 
 ![image](https://github.com/user-attachments/assets/706028ce-1bea-4a1b-882a-a8fff206230e)
 </details>
+
+<details>
+<summary>Level Type: Macro Editor</summary>
+* Редактор макросов был переписан на систему нодов 
+
+![image](https://github.com/user-attachments/assets/63153dec-3820-41f3-80b6-f1cd7ba67e7c)
+</details>
