@@ -31,6 +31,7 @@
 * Level Editor: Добавлена возможность пропуска различных ошибок по отсутствию ассетов
 * Level Editor: Добавлена поддержка user.ltx и шейдерного кэша
 * Level Editor: Исправлена работа `Ignore Materials` в **AIMap Tools**
+* Level Editor: Исправлено чтение .thm для групповых объектов. Теперь читаются по тому же пути, что и сами объекты: `rawdata\group`
 * Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
 * Particles Editor: возможность сохранить с пропуском невалидных партиклов
@@ -282,6 +283,7 @@ Puddles -> Это динамические лужи, появляющиеся п
 
 <details>
 <summary>Level Type: Macro Editor</summary>
+
 * Редактор макросов был переписан на систему нодов 
 
 ![image](https://github.com/user-attachments/assets/63153dec-3820-41f3-80b6-f1cd7ba67e7c)
