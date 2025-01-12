@@ -32,6 +32,12 @@
 * Level Editor: Добавлена поддержка user.ltx и шейдерного кэша
 * Level Editor: Исправлена работа `Ignore Materials` в **AIMap Tools**
 * Level Editor: Исправлено чтение .thm для групповых объектов. Теперь читаются по тому же пути, что и сами объекты: `rawdata\group`
+* Level Editor: Исправлен сброс сектора при замене `Scene Object` через `Reference` 
+* Level Editor: [Добавлен `Multi Replace` с восстановлением секторов](https://www.youtube.com/watch?v=1UCjDdH6BNg)
+* Level Editor: Поддержка открытия `temp\*.tmp` файлов
+* Level Editor: Отрисовка травы переведена на GPU
+* Level Editor: Исправлена загрузка и сохранение `.thm` для GroupObject. Теперь `.thm` хранятся там же, где и сами объекты
+* Level Editor: Оптимизирована отрисовка `Graph Point` на уровне 
 * Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
 * Particles Editor: возможность сохранить с пропуском невалидных партиклов
@@ -217,8 +223,7 @@ __Текущий функционал:__
 * Конвертация DDS -> TGA
 * Конвертация DDS -> PNG
 * Открытие уровней
-* Удаление файлов
-* Копирование файлов (с учётом thm)
+* Удаление/Копирование/Перенос файлов (с учётом thm)
 * Открытие TGA для преобразования в DDS
 * Поиск по файлам/спавн элементам
 * Перемещение файлов/спавн элементов на вьюпорт путём Drag-n-Drop'a.
@@ -238,7 +243,7 @@ __Текущий функционал:__
 * Dynamic Light [(YouTube)](https://www.youtube.com/watch?v=EI3NBB-dfb0)
 * Sound Environments [(YouTube)](https://www.youtube.com/watch?v=-r738Zd1zlE)
 * Particles (+ Distort)
-* Просмотр Cutscene
+* Просмотр Cut-Scene
 
 ![image](https://github.com/user-attachments/assets/052b801c-2888-4de2-82d6-575876c6e0ab)
 </details>
