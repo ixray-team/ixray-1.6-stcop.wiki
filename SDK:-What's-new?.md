@@ -15,11 +15,14 @@
 * Добавлен GPU Skinning, позволяющий работать со скелетными моделями без потери производительности
 * Поддержка 127 костей для динамических моделей
 * * Первые 75 костей обрабатываются на GPU в режиме __Editor__
+***
 * Shader Editor: Увеличено кол-во элементов **Step Sounds** до 16 _(Поддержка IWP)_
+***
 * Actor Editor: Поддержка 32-битных анимаций 
 * Actor Editor: Режим групп сглаживания из 0.4 SDK 
 * Actor Editor: Поддержка групп сглаживаний по **Normal Map**
 * Actor Editor: Возможность [создать Link кость с привязкой статического меша](https://www.youtube.com/watch?v=ibvCIYcw6Jc) на неё
+***
 * Level Editor: Поддержка 32 **rpoint** _(Поддержка OMP)_
 * Level Editor: Увеличена **LOD** карта до 4096x4096
 * Level Editor: Увеличено кол-во **Details** до 512 
@@ -37,11 +40,11 @@
 * Level Editor: Поддержка открытия `temp\*.tmp` файлов
 * Level Editor: Отрисовка травы переведена на GPU
 * Level Editor: Исправлена загрузка и сохранение `.thm` для GroupObject. Теперь `.thm` хранятся там же, где и сами объекты
-* Level Editor: Оптимизирована отрисовка `Graph Point` на уровне 
+* Level Editor: Оптимизирована отрисовка `Graph Point` на уровне
+***
 * Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
 * Particles Editor: возможность сохранить с пропуском невалидных партиклов
-
 ***
 
 <details>
