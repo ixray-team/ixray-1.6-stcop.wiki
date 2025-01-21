@@ -75,5 +75,5 @@ attach_place_idx       = 0
 ## Проигрывание анимации 
 Если Вам нужно проиграть анимацию (кроме момента, с использование предмета), то можно вызвать луа функцию:
 ```lua 
-animslot::play("my_hud_anim", "anm_use")
+animslot.play("my_hud_anim", "anm_use")
 ```
