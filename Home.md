@@ -53,3 +53,4 @@
 ## Утилиты
 * [Компиляторы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компиляторы)
 * [Компрессор](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компрессор)
+* [Dedicated Server](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dedicated-Server)
