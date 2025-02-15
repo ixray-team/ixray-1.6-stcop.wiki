@@ -9,6 +9,7 @@
 ![image](https://github.com/user-attachments/assets/ba1932ab-245f-4aec-a628-bfc75a1b041a)
 
 Для включения PBS материала у текстуры надо при создании **_THM_** включить нужную модель освещения в **_IXR_** редакторах
+* Либо в [THM Editor](https://disk.yandex.ru/d/AkZWYx3Xohdd-g) с правками **_by Mortan_**
 
 ![image](https://github.com/user-attachments/assets/bf1c7cdc-4071-4c09-b070-dd3cad1c02e6)
 
