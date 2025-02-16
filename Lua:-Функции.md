@@ -39,8 +39,8 @@ void set_actor_shadow(bool); //-- Включить/выключить тень �
 ```
 * Движение
 ```cpp
-bool get_movement_state(EMovementStates, EMoveCommand);       //-- Получить состояние движения актора (стейт, команда)
-void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние актора (стейт, команда, статус)
+bool get_movement_state(EMovementStates, EMoveCommand);       //-- Получить состояние движения актора (первое - тип движения, например, желаемый (eWishful); второе - команда движения, например спринт (mcSprint))
+void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние команды движения актора (первое - тип движения; второе - команда движения; третье - статус, true\false)
 ```
 ## CoC Extended
 * Weapon
