@@ -96,6 +96,17 @@
             <text r="170" g="170" b="170" font="letterica16" align="r" vert_align="c">ui_mm_screenshot_format</text>
         </cap_screenshot_format>
 ```
+* Добавлена поддержка градиентов для шрифтов при указании аттрибута `gradient="1"`.
+Принцип работы: указанный цвет шрифта остаётся в верхней части, а в нижней используется половина RGB цветов от этого же цвета. Это значит, что если например стоят цвета RGB `255, 0, 0`, то нижняя часть будет использовать цвета RGB `127.5, 0, 0`.
+
+![image](https://github.com/user-attachments/assets/041a244d-fee1-48bc-a1d5-d705fda5d248) 
+
+Пример реализации:
+```xml
+	    <caption x="0" y="20" width="467" height="30">
+		    <text font="graffiti32" align="c" color="red" gradient="1">ui_mm_load_game</text>
+	    </caption>
+```
 ### CUIMotionIcon
 * Добавлена поддержка ```motion_icon.xml``` из ТЧ.
 
