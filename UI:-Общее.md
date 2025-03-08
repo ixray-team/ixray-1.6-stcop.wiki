@@ -98,14 +98,24 @@
 ```
 * Добавлена поддержка градиентов для шрифтов при указании аттрибута `gradient="1"`.
 
-Принцип работы: указанный цвет шрифта остаётся в верхней части, а в нижней используется половина RGB цветов от этого же цвета. Это значит, что если например стоят цвета RGB `255, 0, 0`, то нижняя часть будет использовать цвета RGB `127.5, 0, 0`.
+Также можно менять направление градиента с помощью аттрибута `gradient_mode`. Принимаемые значения: 
+
+```vert``` - сверху вниз (стандартное значение)
+
+```horz``` - слева направо
+
+```back``` - справа налево
+
+```down``` - снизу вверх
+
+Цвет градиента можно менять аттрибутом `gradient_color`. Работает по тому же принципу, что и обычный аттрибут `color`.
 
 ![image](https://github.com/user-attachments/assets/041a244d-fee1-48bc-a1d5-d705fda5d248) 
 
 Пример реализации:
 ```xml
 	    <caption x="0" y="20" width="467" height="30">
-		    <text font="graffiti32" align="c" color="red" gradient="1">ui_mm_load_game</text>
+		    <text font="graffiti32" align="c" color="red" gradient="1" gradient_mode="vert" gradient_color="blue">ui_mm_load_game</text>
 	    </caption>
 ```
 ### CUIMotionIcon
