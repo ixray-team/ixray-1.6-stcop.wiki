@@ -254,6 +254,14 @@ __Текущий функционал:__
 * Просмотр Cut-Scene
 
 ![image](https://github.com/user-attachments/assets/052b801c-2888-4de2-82d6-575876c6e0ab)
+
+Имеются следующие настройки: 
+* Проверка `Space Restrictors`
+* Перемещение актора на позицию редакторской камеры
+* Включение стадии `build_artefact_spawn_pos`
+
+![image](https://github.com/user-attachments/assets/998fe370-ea21-40b6-a779-9363fbd533e4)
+
 </details>
 
 <details>
