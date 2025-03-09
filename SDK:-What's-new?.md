@@ -167,6 +167,10 @@
 * Для сферических шейпов используется скейл по радиусу
 
 ![image](https://github.com/user-attachments/assets/a9b41216-8b9c-450a-bb0d-80076ba3521c)
+
+* Поддержка работы в режиме Local и World
+![image](https://github.com/user-attachments/assets/ba287233-9924-496c-98e3-014454c50de6)
+
 </details>
 
 <details>
