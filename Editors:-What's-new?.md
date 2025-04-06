@@ -54,6 +54,11 @@
 Добавлена возможность загрузки и сохранения настроек кисти **"Random Append"**
 
 ![image](https://github.com/user-attachments/assets/535bd6fc-bb38-4a6a-935f-673aadc9a379)
+
+Поддержка D&D из **Content Browser**
+
+![ezgif-73c713f1518b07](https://github.com/user-attachments/assets/63630b81-e933-4300-822c-1edd571c70b0)
+
 </details>
 
 <details>
