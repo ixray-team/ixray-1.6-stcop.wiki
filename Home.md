@@ -9,7 +9,7 @@
 * [Мультиплеер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Мультиплеер)
 * [Интеграции](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
 * [Система игнорирования файлов](https://github.com/ixray-team/ixray-1.6-stcop/wiki/xrignore)
-* [IXR SDK](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Editors:-What's-new%3F)
+* [IXR SDK](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Editors-features)
 * * [Plugins](https://github.com/ixray-team/ixray-1.6-stcop/wiki/SDK:-Plugins)
 ## Конфиги
 * [Общие изменения](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D0%B8:-%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
