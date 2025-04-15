@@ -47,6 +47,8 @@
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
 * Particles Editor: возможность сохранить с пропуском невалидных партиклов
 ***
+* Post Process Editor: `Интегрирован в Actor Editor`
+* Dialog Editor: [Реализован на системе нод](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dialog-Editor)
 
 <details>
 <summary>Random Append</summary>
