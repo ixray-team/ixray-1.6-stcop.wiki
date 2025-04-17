@@ -19,8 +19,8 @@ anm_idle_moving_empty = colt1911_idle_moving, colt1911_opened, 1.9
 hud_fov = float
 ```
 
-## Ноги от первого лица>
- [!IMPORTANT]
+## Ноги от первого лица
+> [!IMPORTANT]
 > **Статус**: Поддерживается <br>
 > **Минимальная версия**: 1.1
 ### Настройка конфига
