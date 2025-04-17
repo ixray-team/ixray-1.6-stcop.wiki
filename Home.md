@@ -27,7 +27,7 @@
 * * [Панель машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины#ui-индикаторы)
 * * [UIKnifeParams](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UIKnifeParams)
 ## Разное
-* [Мировые объекты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
+* [Мировые объекты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Мировые-объекты)
 * * [Машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
 * * [NPC](https://github.com/ixray-team/ixray-1.6-stcop/wiki/NPC)
 * * [Мутанты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9C%D1%83%D1%82%D0%B0%D0%BD%D1%82%D1%8B)
