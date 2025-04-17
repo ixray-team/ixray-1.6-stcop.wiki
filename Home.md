@@ -27,9 +27,10 @@
 * * [Панель машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины#ui-индикаторы)
 * * [UIKnifeParams](https://github.com/ixray-team/ixray-1.6-stcop/wiki/UIKnifeParams)
 ## Разное
-* [Машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
-* [NPC](https://github.com/ixray-team/ixray-1.6-stcop/wiki/NPC)
-* [Мутанты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9C%D1%83%D1%82%D0%B0%D0%BD%D1%82%D1%8B)
+* [Мировые объекты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
+* * [Машины](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Машины)
+* * [NPC](https://github.com/ixray-team/ixray-1.6-stcop/wiki/NPC)
+* * [Мутанты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9C%D1%83%D1%82%D0%B0%D0%BD%D1%82%D1%8B)
 * [HUD Объекты](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
 * [HUD Анимации](https://github.com/ixray-team/ixray-1.6-stcop/wiki/HUD:-Анимации)
 * [Зоны (Костры, аномалии...)](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Zones)
