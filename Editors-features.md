@@ -321,3 +321,21 @@ Puddles -> Это динамические лужи, появляющиеся п
 
 ![image](https://github.com/user-attachments/assets/63153dec-3820-41f3-80b6-f1cd7ba67e7c)
 </details>
+
+<details>
+<summary>Weather Properties</summary>
+
+**Weather Properties** -> отдельное окно, для быстрой настройки погоды в редакторе[**'Options/Menu -> Enviroment -> Weather properties'**]:
+![2](https://github.com/user-attachments/assets/54ef6690-d4eb-4600-8f71-76b25ef908f5)
+
+**В этом окне можно настроить:**
+* Текущий погодный цикл
+* Текущее время суток
+* Тайм фактор, или вовсе остановить время.
+* Отключить коллизию капель дождя(крайне полезно, при просадке ФПС при дожде)
+* Вкл/выкл звука дождя по крышам
+* Так же добавлены стандартные настройки - 'Fog/Real Time/Mute Sounds/Stats/Draw Grid'
+![3](https://github.com/user-attachments/assets/c3c4979d-80d6-4fb5-a0e6-53d556c22e72)
+![4](https://github.com/user-attachments/assets/3d2fb5d7-7127-452d-b3f5-7f2fd1b5abc2)
+![5](https://github.com/user-attachments/assets/35015a9c-650e-4880-818a-d97634b0dbf7)
+</details>
