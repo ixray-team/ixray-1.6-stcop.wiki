@@ -114,6 +114,7 @@ end
 ![image](https://github.com/user-attachments/assets/a6258c01-55f9-4510-b019-577cc7e1460f)
 
 Открываем OMF анимаций рук и ищем нужную анимацию, для удобства, выбираем в опции `Motion time format` формат `Keys`.
+
 ![image](https://github.com/user-attachments/assets/3c270fd2-83f4-4dda-b662-3a139e4b8710)
 ![image](https://github.com/user-attachments/assets/fbe1532f-5a95-473d-81e3-f4c802fd5606)
 
