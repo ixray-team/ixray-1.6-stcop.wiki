@@ -50,9 +50,9 @@ hands_orientation_16x9			 = 0.000000,0.000000,0.000000
 hands_position	                         = 0.000000,0.011600,0.015000 ;Позиция рук
 hands_position_16x9                      = 0.000000,0.011600,0.015000
 
-;Звуки (аналогично с оружием)
+; Звуки (аналогично с оружием)
 sound_1 = interface\item_usage\antirad_use ;Путь к звуку, который хотим отыграть (Опционально, если звук не требуется, то данная строка должна отсутствовать)
-Если звуков несколько:
+; Если звуков несколько:
 sound_1 = interface\item_usage\antirad_use
 sound_11 = interface\item_usage\antirad_use1
 sound_12 = interface\item_usage\antirad_use2
