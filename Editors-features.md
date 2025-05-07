@@ -60,7 +60,7 @@
 
 <details>
 <summary>Height Map (Terrain) </summary>
-</br>
+
 * Добавлена поддержка карты высоты в формате `r16` 
 * Добавляется на сцену переносом из `Content Browser`
 * Можно извлечь из модели 
