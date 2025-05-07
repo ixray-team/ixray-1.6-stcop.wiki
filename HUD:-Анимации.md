@@ -90,7 +90,7 @@ right2_lua_callback = null ; Вызывает скрипт при достиже
 
 ```lua
 --Функция всегда должна возвращать string!!!
-function modify_exo(section)
+function modify_exo_sect(section)
 	if db.actor then
 		local outfit = db.actor:item_in_slot(7)
 		if outfit and (outfit:section() == "exo_outfit" or outfit:section() == "svoboda_exo_outfit") and ini:line_exist(section, "modify_exo_sect") then
