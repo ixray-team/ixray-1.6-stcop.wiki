@@ -46,6 +46,8 @@
 * Level Editor: Исправлена загрузка и сохранение `.thm` для GroupObject. Теперь `.thm` хранятся там же, где и сами объекты
 * Level Editor: Оптимизирована отрисовка `Graph Point` на уровне
 * Level Editor: [Поддержка системы плагинов](https://github.com/ixray-team/ixray-1.6-stcop/wiki/SDK:-Plugins)
+* Level Editor: Восстановлен режим симуляции для `Sound Src` (Было в 0.4 SDK)
+* Level Editor: Исправлен вылет при `Reload Object` с включенной отрисовкой секторов на локации
 ***
 * Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
