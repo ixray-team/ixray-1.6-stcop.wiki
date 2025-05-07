@@ -59,8 +59,10 @@
 
 <details>
 <summary>Height Map (Terrain) </summary>
+
+[![Видео](https://img.youtube.com/vi/BTRGgUC_dlA/0.jpg)](https://youtu.be/BTRGgUC_dlA)
 <video width="320" height="240" controls>
-  <source src="https://example.com/video.mp4" type="video/mp4">
+  <source src="https://youtu.be/BTRGgUC_dlA" type="video/mp4">
   Ваш браузер не поддерживает видео.
 </video>
 </details>
