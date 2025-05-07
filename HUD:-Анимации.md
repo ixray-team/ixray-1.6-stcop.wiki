@@ -75,18 +75,6 @@ hud_fov = 55 ; Указывается плавающее значение, ко�
 ;LUA. Модификация секции худ аниматора (подмена секции)
 modify_sect_lua_callback = animator_callbacks.modify_exo_sect ; Скрипт.Функция, в функции всегда должен быть аргумент с любым названием, в него будет передаваться текущее название секции худ аниматора. В данном примере мы подменяем секцию антирада, если у нас надет экзоскелет:
 
---Функция всегда должна возвращать string!!!
-function modify_exo(section)
-	if db.actor then
-		local outfit = db.actor:item_in_slot(7)
-		if outfit and (outfit:section() == "exo_outfit" or outfit:section() == "svoboda_exo_outfit") and ini:line_exist(section, "modify_exo_sect") then
-			return ini:r_string(section, "modify_exo_sect") --Читаем из секции худ аниматора параметр modify_exo_sect, который ссылается на секцию для аниматора антирада в экзоскелете
-		end
-	end
-	
-	return section
-end
-
 ;LUA. Проверка на доступность использования
 precondition_functor = safe_zones.in_safe_zone ;Скриптовая функция, которая возвращает true/false, если возвращает false - худ аниматор не запустится, т.к. по какой-то причине описанной в вызываемом коллбеке мы не проходим проверку на разрешение запуска. В основном нужно для блокировки быстрого удара или быстрого броска гранаты в безопасных зонах.
 
@@ -98,6 +86,20 @@ left_lua_callback = null ; Вызывает скрипт при достижен
 left2_lua_callback = null ; Вызывает скрипт при достижении требуемого кадра в "Left2" моушен марке
 right_lua_callback = null ; Вызывает скрипт при достижении требуемого кадра в "Right" моушен марке
 right2_lua_callback = null ; Вызывает скрипт при достижении требуемого кадра в "Right2" моушен марке
+```
+
+```lua
+--Функция всегда должна возвращать string!!!
+function modify_exo(section)
+	if db.actor then
+		local outfit = db.actor:item_in_slot(7)
+		if outfit and (outfit:section() == "exo_outfit" or outfit:section() == "svoboda_exo_outfit") and ini:line_exist(section, "modify_exo_sect") then
+			return ini:r_string(section, "modify_exo_sect") --Читаем из секции худ аниматора параметр modify_exo_sect, который ссылается на секцию для аниматора антирада в экзоскелете
+		end
+	end
+	
+	return section
+end
 ```
 
 ## Добавление моушен марок в анимацию
