@@ -55,6 +55,15 @@
 ***
 * Post Process Editor: `Интегрирован в Actor Editor`
 * Dialog Editor: [Реализован на системе нод](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dialog-Editor)
+</br>
+
+<details>
+<summary>Height Map (Terrain) </summary>
+<video width="320" height="240" controls>
+  <source src="https://example.com/video.mp4" type="video/mp4">
+  Ваш браузер не поддерживает видео.
+</video>
+</details>
 
 <details>
 <summary>Random Append</summary>
