@@ -15,7 +15,7 @@
 
 **Конкретно что и кому принадлежит описывается в чейнжлоге!**
 
-## Общие изменения
+## Различные исправления
 * Добавлен GPU Skinning, позволяющий работать со скелетными моделями без потери производительности
 * Поддержка 127 костей для динамических моделей
 * * Первые 75 костей обрабатываются на GPU в режиме __Editor__
@@ -55,16 +55,17 @@
 ***
 * Post Process Editor: `Интегрирован в Actor Editor`
 * Dialog Editor: [Реализован на системе нод](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dialog-Editor)
-</br>
+
+## Расширенные возможности
 
 <details>
 <summary>Height Map (Terrain) </summary>
+</br>
+* Добавлена поддержка карты высоты в формате `r16` 
+* Добавляется на сцену переносом из `Content Browser`
+* Можно извлечь из модели 
 
-[![Видео](https://img.youtube.com/vi/BTRGgUC_dlA/0.jpg)](https://youtu.be/BTRGgUC_dlA)
-<video width="320" height="240" controls>
-  <source src="https://youtu.be/BTRGgUC_dlA" type="video/mp4">
-  Ваш браузер не поддерживает видео.
-</video>
+**Подробнее:** https://youtu.be/BTRGgUC_dlA
 </details>
 
 <details>
