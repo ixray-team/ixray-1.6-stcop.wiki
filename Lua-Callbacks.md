@@ -154,7 +154,7 @@ end
 ```
 * OnGetRankingsArraySize
 ```lua
--- called from engine! It's how many character rankings to display! u8 (max 255)
+-- It's how many character rankings to display! u8 (max 255)
 function get_rankings_array_size()
 	return coc_ranking_array_size
 end	
@@ -186,7 +186,6 @@ end
 * OnUpdateBestWeapon
 ```lua
 -- if return game_object then it ignores engine. If return nil, then engine tries to find item to kill
--- called from engine!
 function update_best_weapon(npc,cur_wpn)
 	return nil
 end
@@ -195,6 +194,7 @@ end
 * OnZoneTouch
 ```lua
 function CZone_Touch(zone_game_object)
+	-- if true: play sound
 	return false
 end
 ```
