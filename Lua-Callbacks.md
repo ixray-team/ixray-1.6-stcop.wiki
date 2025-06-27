@@ -186,3 +186,12 @@ function update_best_weapon(npc,cur_wpn)
 	return nil
 end
 ```
+### Improved Weapon Pack
+* OnZoneTouch
+```lua
+-- if return game_object then it ignores engine. If return nil, then engine tries to find item to kill
+-- called from engine!
+function CZone_Touch(zone_game_object)
+	return false
+end
+```
