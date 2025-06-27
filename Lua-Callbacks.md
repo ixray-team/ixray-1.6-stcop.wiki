@@ -1,7 +1,7 @@
 ## Binder Callbacks
-> [!IMPORTANT]  
-> **Статус**: Поддерживается
-> **Минимальная версия**: 1.1
+> [!IMPORTANT]
+> **Статус**: Поддерживается  <br>
+> **Минимальная версия**: 1.1  <br>
 
 ### CGameObject
 ```lua
@@ -25,7 +25,11 @@ actor_before_death(killer_id)
 ```
 
 ## Static Callbacks
-> Статические колбеки - это функции, которые не привязаны к игровым объектам, а являются глобальными. 
+> [!IMPORTANT]
+> **Статус**: Поддерживается  <br>
+> **Минимальная версия**: 1.3  <br>
+
+> Статические колбеки - это функции, которые не привязаны к игровым объектам, а являются глобальными.
 
 Для их активации перейдите в файл `game_global.ltx` и раскомментируйте нужные вам
 
@@ -96,5 +100,89 @@ from_slot and to_slot values:
 --]]
 function CUIActorMenu_OnItemDropped(itm1,itm2,from_slot,to_slot)
 	return true
+end
+```
+* OnItemFocusReceive
+```lua
+function CUIActorMenu_OnItemFocusReceive(itm)
+	return true
+end
+```
+* OnItemFocusLost
+```lua
+function CUIActorMenu_OnItemFocusLost(itm)
+	return true
+end
+```
+* OnCanMoveToPartner
+```lua
+function CUIActorMenu_CanMoveToPartner(parent, itm, r1, r2, item_weight, partner_inv_weight, partner_max_weight)
+	return true
+end
+```
+* OnItemAvailableToTrade
+```lua
+-- useful for when doing npc:use(db.actor) when NPC is alive
+-- basically what is available in the corpse loot menu while npc is alive
+function CInventory_ItemAvailableToTrade(npc,item)
+	return true
+end
+```
+* OnPropertyBoxClicked
+```lua
+function property_box_clicked(property_ui)
+end
+```
+* OnPropertyBoxAddProperties
+```lua
+function property_box_add_properties(property_ui,id,level_name,hint)
+end
+```
+* OnSetActiveSubdialog
+```lua
+-- You can use ActorMenu.get_pda_menu():GetActiveSection() to find out active pda tab
+-- UI returned must be CUIScriptWnd
+function set_active_subdialog(section)
+-- example (or nil)
+	return ui_pda_relations_tab.get_ui()
+end
+```
+* OnGetRankingsArraySize
+```lua
+-- called from engine! It's how many character rankings to display! u8 (max 255)
+function get_rankings_array_size()
+	return coc_ranking_array_size
+end	
+```
+* OnKeyPress
+```lua
+function on_key_press(dik,bind)
+	return false
+end
+```
+* OnGetVisibleValue
+```lua
+-- This occurs during the visible check. If value >= visiblity_threshold then object is considered visible
+-- warning npc and who can be nil sometimes
+function get_visible_value(npc,who,time_delta,time_quant,luminocity,velocity_factor,velocity,distance,object_distance,always_visible_distance)
+	distance = distance <= 0 and 0.00001 or distance
+	luminocity = luminocity <= 0 and 0.0001 or luminocity
+	
+	if (level_weathers.bLevelUnderground) then 
+		luminocity = luminocity + 0.35
+	end
+	
+	-- unaltered formula
+	-- time_delta / time_quant * luminocity * (1 + velocity_factor*velocity) * (distance - object_distance) / (distance - always_visible_distance)
+	
+	return  time_delta / time_quant * luminocity * (1 + velocity_factor*velocity) * (distance - object_distance) / distance
+end
+```
+* OnUpdateBestWeapon
+```lua
+-- if return game_object then it ignores engine. If return nil, then engine tries to find item to kill
+-- called from engine!
+function update_best_weapon(npc,cur_wpn)
+	return nil
 end
 ```
