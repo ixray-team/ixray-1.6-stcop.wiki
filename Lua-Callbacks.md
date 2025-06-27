@@ -1,9 +1,9 @@
-## Binder Callbacks
+# Binder Callbacks
 > [!IMPORTANT]
 > **Статус**: Поддерживается  <br>
 > **Минимальная версия**: 1.1  <br>
 
-### CGameObject
+## CGameObject
 ```lua
 item_to_belt(obj) -- предмет переместился на пояс
 item_to_slot(obj) -- предмет переместился в слот 
@@ -17,14 +17,14 @@ weapon_zoom_in(owner, weapon)
 weapon_zoom_out(owner, weapon)
 ```
 
-### CActor
+## CActor
 ```lua
 weapon_magazine_empty(weapon, ammo_count)
 hud_animation_end(hud_obj, hud_obj_section, current_motion, state, anim_slot)
 actor_before_death(killer_id)
 ```
 
-## Static Callbacks
+# Static Callbacks
 > [!IMPORTANT]
 > **Статус**: Поддерживается  <br>
 > **Минимальная версия**: 1.3  <br>
@@ -33,14 +33,22 @@ actor_before_death(killer_id)
 
 Для их активации перейдите в файл `game_global.ltx` и раскомментируйте нужные вам
 
-### Call of Chernobyl
+## IX-Ray 
+* OnSkipKillActor
+```lua
+--// see xr_effects.enable_ui
+```
+* OnStartAttack
+```lua
+--// see sim_combat.start_attack in "Clear Sky"
+```
+## Call of Chernobyl
 * OnCanTake
 ```lua
 function CInventoryBox_CanTake(inv_box, item)
 	return true
 end
 ```
-
 * OnBeforeHit
 ```lua
 -- Called before actor hit callback
@@ -49,7 +57,6 @@ function CActor__BeforeHitCallback(actor,shit,bone_id)
 	return true
 end
 ```
-
 * OnUnregister
 ```lua
 -- called in CSE_ALifeDynamicObject::on_unregister()
@@ -57,7 +64,6 @@ end
 function CSE_ALifeDynamicObject_on_unregister(id)
 end
 ```
-
 * OnInventoryEat
 ```lua
 -- called when an inventory item is eaten/used
@@ -66,7 +72,6 @@ function CInventory__eat(npc,item)
 	return true
 end
 ```
-
 * OnBeforeChangeLevel
 ```lua
 function CALifeUpdateManager__on_before_change_level(packet)
@@ -186,12 +191,28 @@ function update_best_weapon(npc,cur_wpn)
 	return nil
 end
 ```
-### Improved Weapon Pack
+## Improved Weapon Pack
 * OnZoneTouch
 ```lua
--- if return game_object then it ignores engine. If return nil, then engine tries to find item to kill
--- called from engine!
 function CZone_Touch(zone_game_object)
 	return false
+end
+```
+## Gunslinger
+* OnCanDisassembleItem
+```lua
+function gunsl_can_disassemble_item(section, condition, partner_profile_name)
+	return false
+end
+```
+* OnQuestionDisassembleItem
+```lua
+function gunsl_question_disassemble_item(section, condition, can_disassemble, partner_profile_name)
+	return "some text"
+end
+```
+* OnEffectDisassemble
+```lua
+function gunsl_effect_disassemble(section, condition, partner_profile_name)
 end
 ```
