@@ -1,6 +1,9 @@
-## Общие отличия
-placeholder
-
+## Общие особенности
+* Используется единый с ЗП модуль `xrGame.dll`, благодаря чему большинство возможностей движка из ЗП доступны в ЧН и наоборот.
+* Для файла конфигурации ножа (файл `gamedata\configs\weapons\w_knife.ltx`) используются параметры из ЗП.
+* Обнаружение аномалий определяется теперь по секциям, а не по классам (файл `gamedata\configs\misc\radiation_counter.ltx`).
+* Используется система обнаружения артефактов у детектора "Велес" из ЗП (файл `gamedata\configs\ui\ui_detector_artefact.xml`).
+* Портированы из ЗП скрипты `level_weathers.script`, `ph_door.script`, `sr_no_weapon.script` и `xr_sound.script`.
 
 ## Стандартные значения в `engine_external.ltx`
 
