@@ -4,6 +4,7 @@
 * Обнаружение аномалий определяется теперь по секциям, а не по классам (файл `gamedata\configs\misc\radiation_counter.ltx`).
 * Используется система обнаружения артефактов у детектора "Велес" из ЗП (файл `gamedata\configs\ui\ui_detector_artefact.xml`).
 * Портированы из ЗП скрипты `level_weathers.script`, `ph_door.script`, `sr_no_weapon.script` и `xr_sound.script`.
+* Благодаря использованию `xrGame.dll` из ЗП можно теперь использовать UI из ЗП.
 
 ## Стандартные значения в `engine_external.ltx`
 
