@@ -15,6 +15,7 @@ weapon_jammed(owner, weapon)
 weapon_fired(owner, weapon, ammo_elapsed, ammo_type)
 weapon_zoom_in(owner, weapon)
 weapon_zoom_out(owner, weapon)
+hit(owner, damage, direction, hitter, bone_id)
 ```
 
 ## CActor
