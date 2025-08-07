@@ -9,13 +9,14 @@ item_to_belt(obj) -- предмет переместился на пояс
 item_to_slot(obj) -- предмет переместился в слот 
 item_to_ruck(obj) -- предмет переместился в инвентарь 
 
-on_foot_step(power, b_play, b_ground, b_hud_view)
+on_foot_step(power, b_play, b_ground, b_hud_view) -- шаг по террейну
 
 weapon_jammed(owner, weapon)
 weapon_fired(owner, weapon, ammo_elapsed, ammo_type)
 weapon_zoom_in(owner, weapon)
 weapon_zoom_out(owner, weapon)
-hit(owner, damage, direction, hitter, bone_id)
+
+hit(owner, damage, direction, hitter, bone_id) -- получение хита
 ```
 
 ## CActor
