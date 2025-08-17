@@ -79,6 +79,8 @@ u32 get_state();                            //-- Получить state худо
 u16 ammo_get_count();                       //-- Получить количество патронов 
 void AmmoSetCount(count);                   //-- Установить кол-во патронов
 int AmmoBoxSize();                          //-- Получить кол-во патронов в 1 пачке 
+int get_ammo_in_magazine_and_chamber()      //-- Получить суммарное значение боеприпасов снаряжённых в магазин и патронник (chamber)
+bool is_weapon_use_chamber()                //-- Использует ли оружие патронник (chamber)
 ```
 ## CCar
 ```cpp
