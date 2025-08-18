@@ -16,7 +16,38 @@ void show_legs(bool) //-- показать/скрыть ноги
 ### Новое
 * Статус ГГ
 ```cpp
-bool is_god_mode() //-- Находится ли ГГ в "режиме бога"
+bool is_god_mode()
+//-- Находится ли ГГ в "режиме бога"
+
+void SetInvulnerable(bool)
+//-- Установить "Режим Бога"
+
+bool ActorIsJump();
+//-- Проверяет, в прыжке ли актер в данный момент.
+
+float GetActorMaxWeight() const;
+//-- Возвращает максимальный вес, который актер может нести.
+
+void SetActorMaxWeight(float max_weight);
+//-- Устанавливает максимальный вес, который актер может нести.
+
+float GetActorMaxWalkWeight() const;
+//-- Возвращает максимальный вес, при котором актер может передвигаться.
+
+void SetActorMaxWalkWeight(float max_walk_weight);
+//-- Устанавливает максимальный вес, при котором актер может передвигаться.
+
+float GetAdditionalMaxWeight() const;
+//-- Возвращает дополнительный вес, который костюм актера позволяет нести сверх стандартного лимита.
+
+void SetAdditionalMaxWeight(float add_max_weight);
+//-- Устанавливает дополнительный вес, который костюм актера позволяет нести сверх стандартного лимита.
+
+float GetAdditionalMaxWalkWeight() const;
+//-- Возвращает дополнительный вес, при котором актер может передвигаться.
+
+void SetAdditionalMaxWalkWeight(float add_max_walk_weight);
+//-- Устанавливает дополнительный вес, при котором актер может передвигаться.
 ```
 * Камера
 ```cpp
@@ -31,6 +62,7 @@ float get_booster_influence_time(EBoostParams); //-- Получить время
 
 void apply_booster(string);                     //-- Применить бустер (имя секции с параметрами бустера)
 void set_booster_time(number, EBoostParams);    //-- Установить время влияния бустера (время, параметр буста из EBoostParams)
+float get_actor_power_boost_time()              //-- Возвращает время действия активного eBoostPowerRestore 
 ```
 * Тень от ГГ
 ```cpp
@@ -41,6 +73,40 @@ void set_actor_shadow(bool); //-- Включить/выключить тень �
 ```cpp
 bool get_movement_state(EMovementStates, EMoveCommand);       //-- Получить состояние движения актора (первое - тип движения, например, желаемый (eWishful); второе - команда движения, например спринт (mcSprint))
 void set_movement_state(EMovementStates, EMoveCommand, bool); //-- Установить состояние команды движения актора (первое - тип движения; второе - команда движения; третье - статус, true\false)
+```
+* Инвентарь
+```cpp
+void set_pda_disabled(bool)
+//-- Выключить/включить PDA
+
+bool is_pda_disabled()
+//-- Доступен ли PDA
+
+void set_inventory_disabled(bool)
+//-- Выключить/включить инвентарь
+
+bool is_inventory_disabled()
+//-- Доступен ли инвентарь
+```
+* Взаимодействия
+```cpp
+void attach_vehicle(CScriptGameObject* Car, bool force)
+ //-- Посадить актера в машину
+
+void detach_vehicle(bool force)
+//-- Высадить актера из машины
+
+CScriptGameObject* get_attached_vehicle()
+//-- Возвращает текущий Holder, в котором находится актер
+
+bool is_ladder()
+//-- Находится ли актер на лестнице
+
+string get_cutscene_visual()
+//-- Возвращает название визуала во время активной Cut Scene
+
+void set_best_enemy(CScriptGameObject*)
+//-- Установить активную цель
 ```
 ## CoC Extended
 * Weapon
@@ -348,38 +414,23 @@ Fvector GetLastPosition();
 
 ## CScriptGameObject
 
+* Свойства
+
+```csharp
+property bool mechanic //-- set - сделать НПС механником; get - является ли NPC механником
+```
+
 * Функции
 
 ```cpp
-bool ActorIsJump();
-//-- Проверяет, в прыжке ли актер в данный момент.
+void set_fire(bool)
+//-- Включить/выключить стрельбу
 
-float GetActorMaxWeight() const;
-//-- Возвращает максимальный вес, который актер может нести.
-
-void SetActorMaxWeight(float max_weight);
-//-- Устанавливает максимальный вес, который актер может нести.
-
-float GetActorMaxWalkWeight() const;
-//-- Возвращает максимальный вес, при котором актер может передвигаться.
-
-void SetActorMaxWalkWeight(float max_walk_weight);
-//-- Устанавливает максимальный вес, при котором актер может передвигаться.
-
-float GetAdditionalMaxWeight() const;
-//-- Возвращает дополнительный вес, который костюм актера позволяет нести сверх стандартного лимита.
-
-void SetAdditionalMaxWeight(float add_max_weight);
-//-- Устанавливает дополнительный вес, который костюм актера позволяет нести сверх стандартного лимита.
-
-float GetAdditionalMaxWalkWeight() const;
-//-- Возвращает дополнительный вес, при котором актер может передвигаться.
-
-void SetAdditionalMaxWalkWeight(float add_max_walk_weight);
-//-- Устанавливает дополнительный вес, при котором актер может передвигаться.
+void SetCharacterMaxWeight(float)
+//-- Устанавливает максимальный вес, который InventoryOwner может нести.
 
 float GetTotalWeight() const;
-//-- Возвращает суммарный вес инвентаря актера.
+//-- Возвращает суммарный вес инвентаря InventoryOwner'a.
 
 float Weight() const;
 //-- Возвращает вес конкретного предмета.
@@ -407,6 +458,9 @@ float GetActorRunBackCoef() const;
 
 void SetActorRunBackCoef(float run_back_coef);
 //-- Устанавливает коэффициент бега назад актера.
+
+void set_health_ex()
+//-- Меняем здоровье ентити напрямую, а не через стандартный health (с дельтой)
 ```
 
 <details> 
