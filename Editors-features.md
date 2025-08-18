@@ -27,6 +27,8 @@
 * Actor Editor: Поддержка групп сглаживаний по **Vertex Normals**
 * Actor Editor: Возможность [создать Link кость с привязкой статического меша](https://www.youtube.com/watch?v=ibvCIYcw6Jc) на неё
 ***
+* Level Editor: Добавлена возможность создавать шейпы на локации через `ПКМ -> Create -> Shape`
+* Level Editor: Поддержка 30 **SubMaps** для секторов
 * Level Editor: Поддержка 32 **rpoint** _(Поддержка OMP)_
 * Level Editor: Увеличена **LOD** карта до 4096x4096
 * Level Editor: Увеличено кол-во **Details** до 512 
