@@ -30,20 +30,55 @@ USE_LEGACY_LIGHT = 1
 ```
 
 # Параметры
-## USE_LEGACY_LIGHT
+### USE_LEGACY_LIGHT
 * Оригинальная модель просчёта освещения (Diffuse + Specular)
 
-## USE_BGRA_SKYCOLOR 
+### USE_BGRA_SKYCOLOR 
 * Расчёт цвета неба из погодных конфигов с использованием `BRGA` расстановки каналов 
 * * В выключенном варианте используется `RGBA`
 
-## USE_LEGACY_SKY_TONEMAP
+### USE_LEGACY_SKY_TONEMAP
 * Использование оригинального алгоритма цветокоррекции неба
 
-## USE_NORMAL_HEMI_DISTRIBUTION
-## IBL_FAKE_IRRADANCE
-## IBL_REMAP_IRRADANCE
-## IBL_REMAP_REFLECTIONS
-## IBL_REMAP_POSITIVE_Y
-## IBL_MAX_LOD
-## USE_FULL_SKY_SPHERE
+## Опции IBL / PBS в рендере
+
+Ниже приведено описание доступных дефайнов и их влияния на рендеринг.
+
+---
+
+## `USE_NORMAL_HEMI_DISTRIBUTION`
+Включает влияние нормали поверхности на затенение окружения (hemi lighting).  
+
+---
+
+## `IBL_FAKE_IRRADANCE`
+**(PBS Only)**  
+Костыль для работы PBS с оригинальными текстурами неба (у которых отсутствуют мип-уровни).  
+
+---
+
+## `IBL_REMAP_IRRADANCE`
+Перераспределение (`remap`) **Diffuse Irradiance** текстуры.  
+Делает освещение более "физически корректным", но результат может выглядеть не всегда красивым.  
+
+---
+
+## `IBL_REMAP_REFLECTIONS`
+Аналогичный `remap` для **Specular Reflections** (актуально только для PBS Only).  
+
+---
+
+## `IBL_REMAP_POSITIVE_Y`
+Используется при расчёте **спекулярных отражений**.  
+Особенность GSC-скайкубов: игнорирует туман в отражениях.  
+
+---
+
+## `IBL_MAX_LOD`
+Опциональный параметр.  
+Определяет количество **mip-уровней** в скайкубах.  
+
+---
+
+## `USE_FULL_SKY_SPHERE`
+Включает использование классических **скайкубов** без растягивания.  
