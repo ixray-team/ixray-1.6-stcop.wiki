@@ -43,26 +43,26 @@ USE_LEGACY_LIGHT = 1
 ## Опции IBL / PBS в рендере
 Ниже приведено описание доступных дефайнов и их влияния на рендеринг.
 
-### `USE_NORMAL_HEMI_DISTRIBUTION`
+### USE_NORMAL_HEMI_DISTRIBUTION
 * Включает влияние нормали поверхности на затенение окружения (hemi lighting).  
 
-### `IBL_FAKE_IRRADANCE`
+### IBL_FAKE_IRRADANCE
 **(PBS Only)**  
 * Костыль для работы PBS с оригинальными текстурами неба (у которых отсутствуют мип-уровни).  
 
-### `IBL_REMAP_IRRADANCE`
+### IBL_REMAP_IRRADANCE
 * Перераспределение (`remap`) **Diffuse Irradiance** текстуры.  
 > Делает освещение более "физически корректным", но результат может выглядеть не всегда красивым.  
 
-### `IBL_REMAP_REFLECTIONS`
+### IBL_REMAP_REFLECTIONS
 * Аналогичный `remap` для **Specular Reflections** (актуально только для PBS Only).  
 
-### `IBL_REMAP_POSITIVE_Y`
+### IBL_REMAP_POSITIVE_Y
 * Используется при расчёте **спекулярных отражений**.  
 > Особенность GSC-скайкубов: игнорирует туман в отражениях.  
 
-### `IBL_MAX_LOD`
+### IBL_MAX_LOD
 * _[Опциональный параметр]_ Определяет количество **mip-уровней** в скайкубах.  
 
-### `USE_FULL_SKY_SPHERE`
+## USE_FULL_SKY_SPHERE
 * Включает использование классических **скайкубов** без растягивания.  
