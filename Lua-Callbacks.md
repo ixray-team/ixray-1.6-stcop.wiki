@@ -44,6 +44,21 @@ actor_before_death(killer_id)
 ```lua
 --// see sim_combat.start_attack in "Clear Sky"
 ```
+
+* OnInvBoxCanTakeItem
+```lua
+function CInventoryBox_OnInvBoxCanTakeItem(inv_box_game_object, item_game_object)
+	return true
+end
+```
+
+* OnInvBoxCanPlaceItem
+```lua
+function CInventoryBox_OnInvBoxCanPlaceItem(inv_box_game_object, item_game_object)
+	return true
+end
+```
+
 ## Call of Chernobyl
 * OnCanTake
 ```lua
