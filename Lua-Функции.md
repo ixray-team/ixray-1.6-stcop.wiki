@@ -156,6 +156,10 @@ property fuel_tank;    //-- Свойство объекта: размер топ
 ```
 
 ## CLevel
+```cpp
+u32 get_material_id_by_element(int element) //-- получить материал по индексу треугольника (используется совместно с RayPick)
+```
+
 ### From Lost Alpha
 ```cpp
 LPCSTR get_past_wdesc();                    //-- получить предыдущую погоду
