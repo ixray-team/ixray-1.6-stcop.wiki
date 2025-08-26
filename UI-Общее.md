@@ -28,6 +28,16 @@
 <first_max_color color="pda_red" />
 ```
 
+### CUIMainInGameWnd
+> [!IMPORTANT]  
+> **Статус**: Поддерживается <br>
+> **Минимальная версия**: 1.3
+* Поддержка установки собственных цветов для активного/неактивного типа патронов (static_fmj_ammo, static_ap_ammo и так далее)
+```xml
+<inactive_ammo_color color="pda_green" />
+<active_ammo_color color="pda_red" />
+```
+
 ## Ползунки
 
 ### CUITrackBar
