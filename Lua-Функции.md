@@ -155,11 +155,6 @@ property fuel;         //-- Свойство объекта: текущее то
 property fuel_tank;    //-- Свойство объекта: размер топливного бака
 ```
 
-## CLevel
-```cpp
-u32 get_material_id_by_element(int element) //-- получить материал по индексу треугольника (от RayPick)
-```
-
 ### From Lost Alpha
 ```cpp
 LPCSTR get_past_wdesc();                    //-- получить предыдущую погоду
