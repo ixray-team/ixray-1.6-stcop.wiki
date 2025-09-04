@@ -88,6 +88,14 @@
 </details>
 
 <details>
+<summary>Validation: Пропуск стадий</summary>
+<img width="428" height="228" alt="image" src="https://github.com/user-attachments/assets/958cd86b-0d6c-496e-acd2-8d3313c90769" />
+* Пропуск валидации при `Make All`
+* Пропуск валидации LOD текстур
+* Пропуск валидации дубликатов имён
+</details>
+
+<details>
 <summary>Detail Object List</summary>
 * Поддержка D&D из __Content Browser__
 
