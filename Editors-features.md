@@ -52,6 +52,7 @@
 * Level Editor: Исправлен вылет при `Reload Object` с включенной отрисовкой секторов на локации
 * Level Editor: Добавлен рендер партиклов для `CCustomZone` и его наследников в режиме `Edit`. (Костры, аномалии, etc)
 * Level Editor: По умолчанию AI сетка хранится и собирается в 25 битном формате. AI Map из старых локаций автоматически конвертируется в новый формат 
+* Level Editor: Валидация `Scene Objects` выполняется многопоточно
 ***
 * Particles Editor/Level Editor: импорт уровня/particles.xr из 0.4 версии SDK
 * Particles Editor: больше не удаляет старые файлы из `rawdata/particles` при сохранении, а просто перезаписывает дублирующиеся
@@ -90,6 +91,7 @@
 <details>
 <summary>Validation: Пропуск стадий</summary>
 <img width="428" height="228" alt="image" src="https://github.com/user-attachments/assets/958cd86b-0d6c-496e-acd2-8d3313c90769" />
+
 * Пропуск валидации при `Make All`
 * Пропуск валидации LOD текстур
 * Пропуск валидации дубликатов имён
