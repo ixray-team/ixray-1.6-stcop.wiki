@@ -28,7 +28,6 @@ sp:SetRightAlign(true)            --// установить выравниван
 local IsRight = sp:IsAlignRight() --// получить выравнивание
 ```
 
-```
 ### CUICursor
 > [!IMPORTANT]  
 > **Статус**: Поддерживается <br>
