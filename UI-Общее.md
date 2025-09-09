@@ -17,13 +17,14 @@
 > **Минимальная версия**: 1.3
 * Простейшая реализация вертикальной `StackPanel`. Размещает видимые элементы один за другим автоматически.
 <img width="278" height="118" alt="image" src="https://github.com/user-attachments/assets/086aa7e8-8c8f-45ca-81a1-17c20c00397a" />
+
 ```xml
 <indicator_start_line x="568" y="689" width="0" height="0" stretch="1" right="true"> <!-- right="true": выравнивание справа -->
  <!-- Elements -->
 </indicator_start_line>
 ```
 ```lua
-local sp =  xml:InitStackPanel("indicator_start_line", self)
+local sp =  xml:InitStackPanel("indicator_start_line", self) --> Создаём панель (родитель: CUIWindows)
 sp:SetRightAlign(true)            --// установить выравнивание по правой стороне 
 local IsRight = sp:IsAlignRight() --// получить выравнивание
 ```
