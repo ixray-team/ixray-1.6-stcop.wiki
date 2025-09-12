@@ -1,5 +1,4 @@
 <div align="center">
- <img width="600" alt="ixray_splash" src="https://github.com/ixray-team/ixray-1.6-stcop/assets/13867290/b839ae9d-1049-4609-b26d-e23693198848"> 
  <h1> Документация IX-Ray Platform<br></h1>
 </div>
 
