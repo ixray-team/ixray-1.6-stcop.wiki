@@ -1,6 +1,4 @@
-<div align="center">
- <h1> Документация IX-Ray Platform<br></h1>
-</div>
+# Документация IX-Ray Platform
 
 ## Общее
 * [Основной список изменений](https://github.com/ixray-team/ixray-1.6-stcop/blob/default/CHANGELOG.md)
