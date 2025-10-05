@@ -27,13 +27,8 @@
 </loading_progress_background>
 
 <!-- Полоса прогресса загрузки -->
-<loading_progress x="260" y="599" width="506" height="4" horz="1" min="0" max="100" pos="0" inertion="5.0">
-    <progress>
-        <texture>ui_mm_loading_progress_bar</texture> <!-- Текстура полосы прогресса -->
-    </progress>
-    <min_color r="30" g="88" b="126"/> <!-- Цвет начала полосы -->
-    <middle_color r="60" g="118" b="156"/> <!-- Цвет середины полосы -->
-    <max_color r="90" g="148" b="186"/> <!-- Цвет конца полосы -->
+<loading_progress x="260" y="599" width="506" height="4">
+    <texture>ui_mm_loading_progress_bar</texture> <!-- Текстура полосы прогресса -->
 </loading_progress>
 
 <!-- Процент загрузки -->
