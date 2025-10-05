@@ -1,15 +1,151 @@
 # Документация IX-Ray Platform
 
-## Общее
-* [Основной список изменений](https://github.com/ixray-team/ixray-1.6-stcop/blob/default/.github/CHANGELOG.md)
-* [Система шрифтов](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Fonts)
-* [Мультиплеер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Мультиплеер)
-* [Интеграции](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
-* [Система игнорирования файлов](https://github.com/ixray-team/ixray-1.6-stcop/wiki/xrignore)
-* [IXR SDK](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Editors-features)
-* * [Plugins](https://github.com/ixray-team/ixray-1.6-stcop/wiki/SDK-Plugins)
-* * [Dialog Editor](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dialog-Editor)
+## Навигация
+
+1. Основное
+2. Конфиги
+3. Геймплей
+    - Общее
+    - Снаряжение
+4. Оружейная система
+5. Анимационная система
+6. Динамические модели
+7. Интерфейс
+8. Скриптинг
+9. Графика
+10. Звуки
+11. Редакторы
+12. Утилиты
+13. Система аддонов
+14. Платформы
+    - Clear Sky
+    - Мультиплеер
+15. Руководства и вклад
+
+## Основное
+
+- [Игнорирование файлов `xrignore`](./xrignore.md)
+- [Интеграции](./Интеграции.md)
+- [Как скачать IX‐Ray (стабильную и rolling версии)](./Как-скачать-IX‐Ray-(стабильную-и-rolling-версии).md)
+- [Ключи запуска](./Ключи-запуска.md)
+- [Консольные команды](./Консольные-команды.md)
+
 ## Конфиги
+
+- [Групповое подключение файлов через маски](./Групповое-подключение-файлов-через-маски.md)
+- [Кодировка файлов](./Кодировки-файлов.md)
+- [Локализация игры](./Локализация-игры.md)
+- [Предустановленные пользовательские параметры](./Предустановленные-пользовательские-параметры.md)
+- [DLTX](./DLTX.md)
+- [XMLOverride](./XMLOverride.md)
+
+## Геймплей
+
+### Общее
+
+- [Вид от 3 лица](./Вид-от-3-лица.md)
+- [Диалоги](./Диалоги.md)
+- [Мутанты](./Мутанты.md)
+- [Ноги от 1 лица](./Ноги-протагониста.md)
+- [Персонажи](./Персонажи-(НПС).md)
+- [Симуляция жизни](./Симуляция-жизни.md)
+- [Транспорт](./Транспорт.md)
+
+### Снаряжение
+
+## Оружейная система
+
+## Анимационная система
+
+- Общие сведения
+- Система анимаций от 1 лица
+- Коллбеки к кадрам анимаций
+
+## Динамические модели
+
+- Общие сведения
+- Регулировка отсечения моделей
+
+## Интерфейс
+
+- Общие сведения
+- Параметры предметов
+- Инвентарные слоты
+- Индивидуальные атласы иконок
+- Шрифты
+
+## Скриптинг
+
+- [Базовое пространство имён](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%BE-%D0%B8%D0%BC%D1%91%D0%BD)
+- [Экспортированные enum'ы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-Enums)
+- [Lua: Callbacks](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-Callbacks)
+- [Новые функции](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8)
+- [Система скриптовых коллбэков](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D1%85-%D0%BA%D0%BE%D0%BB%D0%BB%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2)
+- [Сохранения скриптовых данных (luamarshal)](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-LuaMarshal)
+- [Погодный менеджер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-%D0%9F%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80)
+
+## Графика
+
+- Общие сведения
+- Физические корректный рендеринг (PBR)
+- Динамические валлмарки (Dynamic Wallmark)
+- Шейдерные константы
+- Погода
+- Шейдерные опции
+
+## Звуки
+
+- Общие сведения
+- Звуковые слои
+- Звуковые зоны
+- Эффекты снаряжения
+
+## Редакторы
+
+- [IXR SDK](./Editors-features.md)
+    - [Plugins](./SDK-Plugins.md)
+    - [Dialog Editor](./Dialog-Editor.md)
+
+## Утилиты
+
+- [Компиляторы](./Компиляторы.md)
+- [Компрессор](./Компрессор.md)
+
+## Система аддонов
+
+- Общие сведения
+
+## Платформы
+
+### Clear Sky
+
+- [Технические особенности](./IX‐Ray-Clear-Sky-‐-Технические-особенности.md)
+
+### Мультиплеер
+
+- [Общие сведения](./Мультиплеер.md)
+- [Dedicated server](./Dedicated-Server.md)
+
+## Руководства и вклад
+
+- [Правила оформления документации в GitHub Wiki](./Правила-оформления-документации-в-GitHub-Wiki.md)
+
+---
+
+# OLD
+
+## Общее
+- [Основной список изменений](https://github.com/ixray-team/ixray-1.6-stcop/blob/default/.github/CHANGELOG.md)
+- [Система шрифтов](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Fonts)
+- [Мультиплеер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Мультиплеер)
+- [Интеграции](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
+- [Система игнорирования файлов](https://github.com/ixray-team/ixray-1.6-stcop/wiki/xrignore)
+- [IXR SDK](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Editors-features)
+    - [Plugins](https://github.com/ixray-team/ixray-1.6-stcop/wiki/SDK-Plugins)
+    - [Dialog Editor](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dialog-Editor)
+
+## Конфиги
+
 * [Общие изменения](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D0%B8-%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
 * [Кодировка файлов локализации](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9B%D0%BE%D0%BA%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F)
 * [Инвентарные классы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D0%B8-%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B)
@@ -41,26 +177,33 @@
 * [Система скриптовых коллбэков](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D1%85-%D0%BA%D0%BE%D0%BB%D0%BB%D0%B1%D1%8D%D0%BA%D0%BE%D0%B2)
 * [Сохранения скриптовых данных (luamarshal)](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-LuaMarshal)
 * [Погодный менеджер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Lua-%D0%9F%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80)
+
 ## Рендер
-* [Графика](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Графика)
-* [Рендер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Рендер)
-* [PBR](https://github.com/ixray-team/ixray-1.6-stcop/wiki/PBR)
-* [Шейдеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D1%8B-%D0%B2-%D1%88%D0%B5%D0%B9%D0%B4%D0%B5%D1%80%D0%B0%D1%85)
-* * [XML Blends](https://github.com/ixray-team/ixray-1.6-stcop/wiki/XML-Blends)
-* * [Shader Options](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Shader-Options)
-* [Анимации](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Анимации)
-* Поддержка BC7 
+
+- [Графика](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Графика)
+- [Рендер](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Рендер)
+- [PBR](https://github.com/ixray-team/ixray-1.6-stcop/wiki/PBR)
+- [Шейдеры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D1%8B-%D0%B2-%D1%88%D0%B5%D0%B9%D0%B4%D0%B5%D1%80%D0%B0%D1%85)
+    - [XML Blends](https://github.com/ixray-team/ixray-1.6-stcop/wiki/XML-Blends)
+    - [Shader Options](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Shader-Options)
+- [Анимации](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Анимации)
+- Поддержка BC7
+
 ## Addons
-* [Основы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%B0%D0%B4%D0%B4%D0%BE%D0%BD%D0%BE%D0%B2-%D0%BE%D0%B1%D1%89%D0%B5%D0%B5)
-* [XMLOverride](https://github.com/ixray-team/ixray-1.6-stcop/wiki/XMLOverride)
-* [DLTX](https://github.com/ixray-team/ixray-1.6-stcop/wiki/DLTX)
-* [Групповое подключение файлов через маски](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D1%81%D0%BA%D0%B8)
-* [Предустановленные пользовательские параметры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B)
-* [Индивидуальные атласы иконок](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D1%8B-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BA)
+
+- [Основы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%B0%D0%B4%D0%B4%D0%BE%D0%BD%D0%BE%D0%B2-%D0%BE%D0%B1%D1%89%D0%B5%D0%B5)
+- [XMLOverride](https://github.com/ixray-team/ixray-1.6-stcop/wiki/XMLOverride)
+- [DLTX](https://github.com/ixray-team/ixray-1.6-stcop/wiki/DLTX)
+- [Групповое подключение файлов через маски](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D1%81%D0%BA%D0%B8)
+- [Предустановленные пользовательские параметры](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B)
+- [Индивидуальные атласы иконок](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D1%8B-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BA)
+
 ## Утилиты
-* [Компиляторы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компиляторы)
-* [Компрессор](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компрессор)
-* [Dedicated Server](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dedicated-Server)
+
+- [Компиляторы](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компиляторы)
+- [Компрессор](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Компрессор)
+- [Dedicated Server](https://github.com/ixray-team/ixray-1.6-stcop/wiki/Dedicated-Server)
 
 ## Работа с репозиторием
-* [Правила оформления документации в GitHub Wiki](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2-GitHub-Wiki)
+
+- [Правила оформления документации в GitHub Wiki](https://github.com/ixray-team/ixray-1.6-stcop/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2-GitHub-Wiki)
