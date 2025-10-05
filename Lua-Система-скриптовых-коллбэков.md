@@ -1,15 +1,18 @@
 ## Обзор
-> [!IMPORTANT]  
+
+> [!IMPORTANT]
 > **Статус**: Поддерживается <br>
 > **Минимальная версия**: 1.0
 
 ## Система скриптовых коллбэков
+
 * Таблица `intercepts` принимает в себя название функций, активируемых по коллбэку;
 * Функция `RegisterScriptCallback` регистрирует коллбэк;
 * Функция `UnregisterScriptCallback` отменяет регистрацию коллбэка;
 * Функция `SendScriptCallback` посылает коллбэк.
 
 Примерный сценарий использования:
+
 ```lua
 -- доступные типы коллбеков
 local intercepts = {
@@ -21,6 +24,7 @@ local intercepts = {
 	load_state = {}
 }
 ```
+
 ```lua
 -- скрипт
 function DoSomething()
@@ -33,7 +37,8 @@ function DoSomething2()
     SendScriptCallback("load_state")
 end 
 ```
-```lua 
+
+```lua
 -- биндер
 function actor_binder:reinit()
     -- ...

@@ -1,4 +1,5 @@
-## Глобальное пространство 
+## Глобальное пространство
+
 ```cpp
 bool IsDedicated(); //-- Скрипт был вызван на Dedicated сервере
 bool OnClient();    //-- Скрипт был вызван на стороне клиента 
@@ -7,13 +8,17 @@ bool OnServer();    //-- Скрипт был вызван на стороне с
 Fvector2 GetCursorPosition()     //-- Получить позицию курсора
 void SetCursorPosition(Fvector2) //-- Установить позицию курсора
 ```
+
 ## player_hud
+
 ```cpp
 void show_legs(bool) //-- показать/скрыть ноги
 ```
 
 ## CActor
+
 ### Новое
+
 * Статус ГГ
 ```cpp
 bool is_god_mode()
