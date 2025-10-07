@@ -22,11 +22,11 @@
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **USE_LEGACY_LIGHT** | 0,1 | 1 - устаревший пайплайн, 0 - PBR пайплайн |
-| *USE_BGRA_SKYCOLOR* | 0,1 | Формат цвета неба BGRA |
-| *USE_LEGACY_SKY_TONEMAP* | 0,1 | Оригинальный формат ToneMapping для неба |
-| *USE_CGIM_SKY_TWEAK* | 0,1 | Совместимость с CGIM2 |
-| *USE_CGIM_WHITE_TWEAK* | 0,1 | Настройки белого цвета для CGIM2 |
+| USE_LEGACY_LIGHT | 0/1 | 1 - устаревший пайплайн, 0 - PBR пайплайн |
+| USE_BGRA_SKYCOLOR | 0/1 | Формат цвета неба BGRA |
+| USE_LEGACY_SKY_TONEMAP | 0/1 | Оригинальный формат ToneMapping для неба |
+| USE_CGIM_SKY_TWEAK | 0/1 | Совместимость с CGIM2 |
+| USE_CGIM_WHITE_TWEAK | 0/1 | Настройки белого цвета для CGIM2 |
 
 ### [ui]
 
@@ -34,13 +34,13 @@
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **DisableCharacterInfo** | true,false | Отключить информацию о персонаже |
-| **DisableInventoryGrid** | true,false | Использовать альтернативную сетку инвентаря |
+| **DisableCharacterInfo** | true/false | Отключить информацию о персонаже |
+| **DisableInventoryGrid** | true/false | Использовать альтернативную сетку инвентаря |
 | **WeaponIconScale** | 0.65-0.9 | Масштаб иконок оружия (CoP: 0.8, CS: 0.65, SoC: 0.9) |
-| **ShowLoadingStages** | true,false | Показывать стадии загрузки из CS/SoC |
-| **DisableMotionIcon** | true,false | Отключить иконку движения |
-| **PdaRearrangeTabButtons** | true,false | Кнопки в стиле CS с размером зависящим от текста |
-| **UseSavedGameStatic** | true,false | Использовать статичные изображения сохранений |
+| **ShowLoadingStages** | true/false | Показывать стадии загрузки из CS/SoC |
+| **DisableMotionIcon** | true/false | Отключить иконку движения |
+| **PdaRearrangeTabButtons** | true/false | Кнопки в стиле CS с размером зависящим от текста |
+| **UseSavedGameStatic** | true/false | Использовать статичные изображения сохранений |
 
 ### [physics]
 
@@ -48,7 +48,7 @@
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **DeadBodyRagdoll** | true,false | Включить ragdoll физику для тел |
+| **DeadBodyRagdoll** | true/false | Включить ragdoll физику для тел |
 
 ### [gameplay]
 
@@ -58,29 +58,29 @@
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **EnableThirst** | true,false | Включить механику жажды |
-| **EnableSleepiness** | true,false | Включить механику усталости |
-| **EnableAiDieInAnomaly** | true,false | Гибель ИИ в аномалиях |
-| **EnableNPCLookAtActor** | true,false | NPC смотрят на игрока |
-| **EnableAutoreload** | true,false | Автоматическая перезарядка оружия |
-| **EnableMonstersInventory** | true,false | Инвентарь у монстров |
+| **EnableThirst** | true/false | Включить механику жажды |
+| **EnableSleepiness** | true/false | Включить механику усталости |
+| **EnableAiDieInAnomaly** | true/false | Гибель ИИ в аномалиях |
+| **EnableNPCLookAtActor** | true/false | NPC смотрят на игрока |
+| **EnableAutoreload** | true/false | Автоматическая перезарядка оружия |
+| **EnableMonstersInventory** | true/false | Инвентарь у монстров |
 
 #### Система оружия
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **EnableWeaponInertion** | true,false | Инерция оружия (стиль Gunslinger) |
-| **EnableWeaponCollision** | true,false | Коллизия оружия (стиль Shoker) |
-| **EnableImproveWeaponMisfire** | true,false | Улучшенная система осечек (стиль Gunslinger) |
-| **EnableDelayedWeaponActions** | true,false | Отложенные действия с оружием (стиль Gunslinger) |
+| **EnableWeaponInertion** | true/false | Инерция оружия (стиль Gunslinger) |
+| **EnableWeaponCollision** | true/false | Коллизия оружия (стиль Shoker) |
+| **EnableImproveWeaponMisfire** | true/false | Улучшенная система осечек (стиль Gunslinger) |
+| **EnableDelayedWeaponActions** | true/false | Отложенные действия с оружием (стиль Gunslinger) |
 
 #### Дополнительные возможности
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **EnableActorStepWallmarks** | true,false | Следы от шагов на поверхностях (стиль AIW) |
-| **EnableAlternateZoomFovCalc** | true,false | Альтернативный расчет FOV при зуме (стиль Gunslinger) |
-| **EnableInventoryPistolSlot** | true,false | Отдельный слот для пистолетов (как в CS/SoC) |
+| **EnableActorStepWallmarks** | true/false | Следы от шагов на поверхностях (стиль AIW) |
+| **EnableAlternateZoomFovCalc** | true/false | Альтернативный расчет FOV при зуме (стиль Gunslinger) |
+| **EnableInventoryPistolSlot** | true/false | Отдельный слот для пистолетов (как в CS/SoC) |
 
 #### Диалоги и движение
 
@@ -88,8 +88,8 @@
 |----------|----------|----------|
 | **DialogFovScale** | число | Сила увеличения FOV во время диалогов |
 | **TalkDof** | числа | Степень размытия фона в диалоге |
-| **EnableBlockSprintInReload** | true,false | Блокировка спринта во время перезарядки |
-| **DisableSprintWhileOverweight** | true,false | Отключить спринт при перевесе |
+| **EnableBlockSprintInReload** | true/false | Блокировка спринта во время перезарядки |
+| **DisableSprintWhileOverweight** | true/false | Отключить спринт при перевесе |
 | **SprintFovFactor** | число | Сила увеличения FOV во время бега |
 
 ### [render]
@@ -98,8 +98,8 @@
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **DisableLoadScreenTips** | true,false | Отключить советы на экране загрузки |
-| **UseDynamicSnowMask** | true,false | Использовать процедурный снег |
+| **DisableLoadScreenTips** | true/false | Отключить советы на экране загрузки |
+| **UseDynamicSnowMask** | true/false | Использовать процедурный снег |
 | **FontAtlasSize** | 4096 | Размер текстурного атласа шрифтов (степень двойки) |
 
 ### [environment]
@@ -108,7 +108,7 @@
 
 | Параметр | Значения | Описание |
 |----------|----------|----------|
-| **ReadSunConfig** | true,false | Регулировать положение солнца через конфиги|
+| **ReadSunConfig** | true/false | Регулировать положение солнца через конфиги|
 
 ## Расширенные секции
 
