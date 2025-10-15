@@ -555,3 +555,73 @@ ActorMenu.get_maingame()   //-- Получить ID класс maingame
 ```cpp
 void SetSelectedIndex(id) //-- Выделить элемент
 ```
+
+## CScriptGameObject
+Теперь можно добавлять кастомный вычисляемый дополнительный текст.
+Полезно для авто генерации дополнительных динамических характеристик предмета.
+
+```lua
+-- Получить строку дополнительного описания установленного на инвентарный предмет.
+string get_item_additional_description()
+
+-- Установить строку дополнительного описания на инвентарный предмет.
+void set_item_additional_description(string)
+
+-- Очистить строку дополнительного описания установленного на инвентарный предмет.
+void unset_item_additional_description()
+
+-- Установлена ли строка дополнительного описания на инвентарный предмет.
+bool is_item_used_additional_description()
+```
+
+<details> 
+  <summary>Пример оптимизированного варианта установки дополнительного описания к предмету через скрипт</summary>
+
+  ```lua
+  -- Требуется: IXR FRAMEWORK: ^1.0 (в случае отсутствия можно напрямую использовать из _G CUIActorMenu_OnItemFocusReceive)
+  -- Подписываемся на коллбек наведения на предмет мыши (IXR FRAMEWORK)
+	function on_game_start()
+		RegisterScriptCallback("CUIActorMenu_OnItemFocusReceive", this.on_item_focus_receive)
+	end
+
+-- Устанавливаем дополнительный текст к описанию предмета с конкретной секцией при наведении мыши на него (в реальном геймплее можно значительно усложнить код и к примеру генерировать характеристики предмета в зависимости от состояния и тому подобное)
+	function on_item_focus_receive(item_game_object)
+		local trigger_section = "itm_repair_kit_03" -- Секция
+		if item_game_object and item_game_object:id() and item_game_object:section() == trigger_section  then
+			local min_repair_condition = 30 -- Наше кастомное изменяемое со скрипта значение в нашем переведенном тексте
+			local characteristics = {
+				game.translate_string("st_additional_characteristics"),
+				game.translate_string("st_characteristic_category_repair_kit"),
+				game.translate_string("st_characteristic_min_condition_repair_kit") .. tostring(min_repair_condition) .. " %",
+			}
+			
+                        -- Текст можно передавать в метод напрямую но для удобства сделан пример разворачивания из таблицы строковых значений
+			item_game_object:set_item_additional_description(table.concat(characteristics, ""))
+		end
+	end
+
+  ```
+
+  Регистрируем фрагменты строк через языковой файл для корректных переводов
+  ```xml
+  	<string id="st_additional_characteristics">
+		<text> \n%c[255,255,255,255]Характеристики: </text>
+	</string>
+
+	<string id="st_characteristic_category_repair_kit">
+		<text> \n%c[255,255,255,255]• %c[255,255,255,255] Ремонт снаряжения </text>
+	</string>
+
+	<string id="st_characteristic_min_condition_repair_kit">
+		<text> \n%c[255,255,255,255]• %c[255,255,255,255] Минимальный порог использования: </text>
+	</string>
+  ```
+  
+  На выходе получим дополнение к описанию предмета в таком виде с возможностью менять значение(я) в нем при необходимости из скрипта
+  ```xml
+	Предшествующее описание из конфига ...
+	Характеристики: 
+		•  Ремонт снаряжения 
+		•  Минимальный порог использования: 30 %
+  ```
+</details>
