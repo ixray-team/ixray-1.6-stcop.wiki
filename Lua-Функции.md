@@ -604,7 +604,7 @@ bool is_item_used_additional_description()
 
   Регистрируем фрагменты строк через языковой файл для корректных переводов
   ```xml
-  	<string id="st_additional_characteristics">
+  <string id="st_additional_characteristics">
 		<text> \n%c[255,255,255,255]Характеристики: </text>
 	</string>
 
