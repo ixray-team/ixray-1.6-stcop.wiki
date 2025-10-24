@@ -23,7 +23,7 @@
 ```ini
 [general]
 Platform = cs ; Используемая платформа, в данном случае cs (Чистое Небо)
-
+title = st_ixray_title_cs ; Отображаемое имя в Discord Rich Presence, в данном случае уникальное для ЧН
 
 [ui]
 WeaponIconScale = 0.65 ; Размер иконки патронов в maingame.xml. В ЗП по умолчанию стоит значение 0.8, в ЧН - 0.65.
