@@ -477,6 +477,12 @@ void set_sub_inventory_icon(bool m_custom_mark, Fvector2 m_custom_mark_offset, F
   <summary>Примеры</summary>
 
   ```lua
+  -- Пример использования Добавить кастомный текст к иконке предмета в инвентаре
+  item:set_sub_inventory_icon_text("22123", GetARGB(255, 128, 155, 255), "font_product_sans_14", vector2():set(10, 10))
+  
+  -- Пример использования Добавить кастомную текстуру к иконке предмета в инвентаре
+  item:set_sub_inventory_icon(true, vector2():set(3, 3), vector2():set(15, 15), "ui_inGame2_inventory_status_bar", GetARGB(255, 128, 155, 255))
+
   -- Пример использования ActorIsJump
   if actor:ActorIsJump() then
       print("Актер прыгает")
