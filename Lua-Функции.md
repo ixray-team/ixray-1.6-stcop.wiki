@@ -465,6 +465,12 @@ void SetActorRunBackCoef(float run_back_coef);
 
 void set_health_ex()
 //-- Меняем здоровье ентити напрямую, а не через стандартный health (с дельтой)
+
+void set_sub_inventory_icon_text(LPCSTR m_custom_text, int item_custom_text_clr_inv, LPCSTR item_custom_text_font, Fvector2 m_custom_text_offset);
+//-- Добавить кастомный текст к иконке предмета в инвентаре
+
+void set_sub_inventory_icon(bool m_custom_mark, Fvector2 m_custom_mark_offset, Fvector2 m_custom_mark_size, LPCSTR m_custom_mark_texture, int m_custom_mark_clr);
+//-- Добавить кастомную текстуру к иконке предмета в инвентаре
 ```
 
 <details> 
