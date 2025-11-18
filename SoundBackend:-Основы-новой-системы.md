@@ -9,6 +9,8 @@
 ### Dev: SteamAudio (Phonon)
 В коде есть первичная реализация SteamAudio (Phonon). Если кто-то захочет попробовать его, как альтернативу Resonance Audio, то может отключить `#define DISABLE_STEAM_AUDIO`. 
 
+<img width="576" height="387" alt="image" src="https://github.com/user-attachments/assets/8350c915-e1ec-4ea8-9485-a4dfc71c0543" />
+
 Реализовано:
 * HRTF
 * Алгоритмический Reverb (без геометрии)
