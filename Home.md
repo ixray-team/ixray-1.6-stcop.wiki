@@ -2,7 +2,7 @@
 
 | Платформа | Done       | WIP         | TODO        | N/A         |
 |-----------|------------|-------------|-------------|-------------|
-| Windows   | MSVC       | Clang(LLVM)       | ICC         | MinGW, MinGW-w64 |
+| Windows   | MSVC       | Clang(LLVM)       | ICC         | MinGW-w64 |
 | Linux     | Clang(LLVM)      | GCC         |             | ICC         |
 | MacOS     |            |             | Clang(LLVM) |             |
 
