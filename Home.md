@@ -1,5 +1,11 @@
 # Документация IX-Ray Platform
 
+| Платформа | Done       | WIP         | TODO        | N/A         |
+|-----------|------------|-------------|-------------|-------------|
+| Windows   | MSVC       | Clang       | ICC         | MinGW, MinGW-w64 |
+| Linux     | Clang      | GCC         |             | ICC         |
+| MacOS     |            |             | Clang(LLVM) |             |
+
 ## Основное
 
 - [Интеграции](./Интеграции)
