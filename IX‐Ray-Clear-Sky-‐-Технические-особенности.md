@@ -38,6 +38,7 @@ PdaRearrangeTabButtons = true ; Использование старой форм
 
 [gameplay]
 EnableInventoryPistolSlot = true ; Использовать второй слот только для пистолетов
+EnableLegacyUpgradeSystem = true ; Использовать старую систему улучшения, где нельзя одновременно поставить 2 улучшения в одной категории
 
 [render]
 DisableLoadScreenTips = true ; Отключение использования советов на загрузочном экране
