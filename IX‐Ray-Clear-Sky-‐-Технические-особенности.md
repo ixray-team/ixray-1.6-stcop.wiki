@@ -16,10 +16,10 @@
 * Добавлены фиксы состояний НПС в файле `gamedata\scripts\state_mgr_direction.script`.
 * Теперь режим сесть/встать сделан через галочку в опциях, а не через отдельную клавишу, как в ЗП.
 * В файл `gamedata\configs\ui\game_tutorials.xml` добавлен текст `Нажмите любую клавишу для перехода в игру`.
-* Теперь поведение огня у сталкеров регулирается через секцию `fire_queue_params`, как в ЗП.
+* Теперь поведение огня у сталкеров регулируется через секцию `fire_queue_params`, как в ЗП.
 * В инвентаре теперь отображается состояние предметов, как в ЗП.
 * Добавлено переключение языка через главное меню (файл `gamedata\configs\ui\ui_mm_main.xml`).
-* Перенесено оторбажение характеристик предметов из ЗП (файлы `gamedata\configs\ui\actor_menu_item.xml`, `gamedata\configs\ui\af_params.xml` и `gamedata\configs\ui\booster_params.xml`).
+* Перенесено отображение характеристик предметов из ЗП (файлы `gamedata\configs\ui\actor_menu_item.xml`, `gamedata\configs\ui\af_params.xml` и `gamedata\configs\ui\booster_params.xml`).
 
 ## Стандартные значения в `engine_external.ltx`
 
