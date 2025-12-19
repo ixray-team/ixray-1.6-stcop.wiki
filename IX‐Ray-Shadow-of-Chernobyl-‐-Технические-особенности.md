@@ -40,3 +40,19 @@ EnableEngineArtefactSpawn = true ; Чтение параметров спавн�
 DisableLoadScreenTips = true ; Отключение использования советов на загрузочном экране
 UseLegacyParticleLoader = true ; Использование ТЧ формата для файла particles.xr
 ```
+
+## Система инфопоршней
+
+Теперь в каждой платформе доступна ТЧ система поршней, подключаемая через XML файлы и прописываемая в `system.ltx` в секции `info_portions`.
+
+Пример использования:
+
+```xml
+	<info_portion id="test_info_2"> <!-- Название инфопоршня -->
+		<task>storyline_eliminate_gunslinger</task> <!-- Выдача задания: Только для ТЧ -->
+		<dialog>actor_break_dialog</dialog> <!-- Выдача диалога -->
+		<article>about_enciclopedia</article> <!-- Выдача статьи в энциклопедии -->
+		<article_disable>test_article</articledisable> <!-- Убрать статью из энциклопедии -->
+		<disable>test_info_1</disable> <!-- Отключить уже полученный инфопоршень -->
+	</info_portion>
+```
