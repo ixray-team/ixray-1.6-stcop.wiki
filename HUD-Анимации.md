@@ -221,3 +221,9 @@ attach_place_idx       = 0
 ```lua 
 animslot.play("my_hud_anim", "anm_use")
 ```
+
+# HUD анимации классов
+
+> [!IMPORTANT]
+> **Статус**: Поддерживается <br>
+> **Минимальная версия**: 1.3
